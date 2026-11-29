@@ -222,7 +222,70 @@ def series_metrics(s):
         "mdd": float(dd.min()) if len(s) > 1 else None,
         "cur_dd": float(dd.iloc[-1]) if len(s) > 1 else None,
         "chg_1d": float(s.iloc[-1] / s.iloc[-2] - 1) if len(s) > 1 else None,
+        "ann_ret": float((1 + total) ** (365 / days) - 1) if total is not None and days >= GRADE_MIN_DAYS else None,
+        "pos_months": _positive_month_share(s),
+        **{f"r_{k}": _window_return(s, n) for k, n in WINDOWS.items()},
     }
+
+
+WINDOWS = {"1m": 30, "3m": 91, "6m": 182, "1y": 365}
+
+
+def _window_return(s, days):
+    """Return over the last `days` calendar days, using the last NAV on or before the start."""
+    start = s.index[-1] - pd.Timedelta(days=days)
+    if s.index[0] > start:
+        return None
+    base = s[s.index <= start].iloc[-1]
+    return float(s.iloc[-1] / base - 1)
+
+
+def _positive_month_share(s):
+    """Share of calendar months (first partial month excluded) with a positive NAV change."""
+    try:
+        m = s.resample("ME").last()          # pandas >= 2.2
+    except ValueError:
+        m = s.resample("M").last()
+    r = m.pct_change(fill_method=None).dropna()
+    return float((r > 0).mean()) if len(r) >= 2 else None
+
+
+# ---------------------------------------------------------------- Opus grade
+GRADE_MIN_DAYS = 60
+GRADE_FIRM_DAYS = 180      # under ~6 months the grade is shown as provisional
+GRADE_WEIGHTS = {"sharpe": 0.35, "mdd": 0.25, "pos_months": 0.20, "ann_ret": 0.20}
+GRADE_BANDS = [(80, "A+"), (65, "A"), (45, "B"), (30, "C"), (0, "D")]
+
+
+def add_grades(rows):
+    """Opus grade: a 0-100 score from four history-based metrics, each ranked as a percentile
+    half within the fund's strategy and half across all SIFs, then weighted and banded
+    into A+ / A / B / C / D. Funds with under GRADE_MIN_DAYS of NAVs are graded "New".
+
+    It is relative: it says how a fund compares with the other SIFs, not that it is good or bad
+    in absolute terms."""
+    df = pd.DataFrame(rows)
+    if df.empty:
+        return rows
+    ok = (df["days"] >= GRADE_MIN_DAYS) & df[list(GRADE_WEIGHTS)].notna().all(axis=1)
+    g = df[ok].copy()
+    subs = {}
+    for k in GRADE_WEIGHTS:          # higher is better for all four (mdd is negative: -3% beats -10%)
+        uni = g[k].rank(pct=True)
+        cat = g.groupby("category")[k].rank(pct=True)
+        n_cat = g.groupby("category")[k].transform("count")
+        subs[k] = (100 * ((uni + cat) / 2).where(n_cat >= 3, uni)).round(0)
+    score = sum(subs[k] * w for k, w in GRADE_WEIGHTS.items())
+    for i, r in enumerate(rows):
+        if ok.iloc[i]:
+            sc = float(score.loc[i])
+            r["grade_score"] = round(sc)
+            r["grade"] = next(b for lim, b in GRADE_BANDS if sc >= lim)
+            r["grade_parts"] = {k: int(subs[k].loc[i]) for k in GRADE_WEIGHTS}
+            r["grade_provisional"] = bool(r["days"] < GRADE_FIRM_DAYS)
+        else:
+            r["grade_score"], r["grade"], r["grade_parts"], r["grade_provisional"] = None, "New", None, True
+    return rows
 
 
 def summarize(df):
@@ -240,7 +303,7 @@ def summarize(df):
                     "nav": float(last["nav"]), "nav_date": m["to"],
                     "issue": issue_price(float(last["nav"])),
                     "vs_issue": float(last["nav"] / issue_price(float(last["nav"])) - 1), **m})
-    return out
+    return add_grades(out)
 
 
 # ---------------------------------------------------------------- browser API (Pyodide)
@@ -276,6 +339,19 @@ def series_json(code):
     dd = s / s.cummax() - 1
     return json.dumps({"dates": [d.strftime("%Y-%m-%d") for d in s.index],
                        "nav": s.round(4).tolist(), "dd": (dd * 100).round(3).tolist()})
+
+
+def sparks_json(points=90):
+    """Last `points` NAVs per scheme, rebased to the first point, for list sparklines."""
+    h = STATE["hist"]
+    if h.empty:
+        return json.dumps({})
+    h = h.sort_values("date")
+    out = {}
+    for code, g in h.groupby("code"):
+        v = g["nav"].astype(float).to_numpy()[-points:]
+        out[code] = np.round(v / v[0], 5).tolist()
+    return json.dumps(out)
 
 
 def history_csv():

@@ -1,6 +1,6 @@
 # SIF Monitor
 
-A web app that tracks every **Specialised Investment Fund (SIF)** in India: live NAVs, return since the NFO issue price, daily moves, volatility, Sharpe ratio and drawdowns, plus a research snapshot of risk vs return across all 38 strategies.
+A web app that tracks every **Specialised Investment Fund (SIF)** in India: live NAVs, return since the NFO issue price, daily moves, volatility, Sharpe ratio and drawdowns, an **Opus grade** (A+ to D) for quick quality screening, plus a research snapshot of risk vs return across all 38 strategies.
 
 - **No server.** It's a static site, so it can be hosted free on GitHub Pages.
 - **Python everywhere.** A GitHub Action runs `scripts/fetch_nav.py` every evening (IST) to pull AMFI's SIF NAV file and append it to `data/nav_history.csv`. The browser then runs the same `py/sif_analytics.py` with pandas through [Pyodide](https://pyodide.org).
@@ -62,6 +62,19 @@ python scripts/scrape_amfi.py --days 5 --force                 # re-download rec
 
   It calls `https://www.amfiindia.com/api/sif-nav-history?query_type=all_for_date&from_date=YYYY-MM-DD` (the API behind AMFI's NAV-history page), which returns every SIF's NAV for that date. Weekends and holidays return nothing and are skipped. A full backfill makes about 300 requests and takes about 3 minutes.
 - **Manual upload:** you can still upload AMFI NAV-history files or a `date,nav` CSV on the page and click **Download merged CSV**.
+
+## Opus grade
+
+Each fund with 60+ days of NAVs gets a 0-100 score and a letter grade, computed in `py/sif_analytics.py` (`add_grades`):
+
+| Part | Metric | Weight |
+|---|---|---|
+| Risk-adjusted return | Sharpe ratio | 35% |
+| Drawdown | max drawdown (smaller is better) | 25% |
+| Consistency | share of calendar months with a gain | 20% |
+| Return | annualised return since first NAV | 20% |
+
+Each metric is turned into a percentile: half against funds of the same strategy, half against all SIFs (strategies with fewer than 3 graded funds use all SIFs only). Bands: A+ ≥ 80, A ≥ 65, B ≥ 45, C ≥ 30, D below. Under 6 months of history the grade is marked provisional (dashed badge); under 60 days it shows **New**. The grade is relative to other SIFs and is a screening aid, not advice.
 
 ## How the metrics are calculated
 

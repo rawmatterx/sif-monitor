@@ -4,208 +4,433 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SIF Monitor</title>
-<meta name="description" content="Live NAVs, returns, volatility, Sharpe and drawdowns for every Specialised Investment Fund (SIF) in India.">
+<meta name="description" content="Daily NAVs, returns, risk and an Opus quality grade for every Specialised Investment Fund (SIF) in India.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,85..100,600..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a trading-desk monitor - terse, numeric, calm until something is red.
-   IDEA: a control-room readout panel for India's SIF universe.
-   PICTURE: live NAV/drawdown readout for the selected fund; risk-return bubble map below.
-   COLOUR and TYPE: steel panel, black ink, alarm red accent; Inter Tight + Inter.
-   LAYOUT: title + KPI strip, live table + chart, research snapshot, upload, footer. */
-:root{color-scheme:light dark;
- --bg:light-dark(#d5dbe0,#16191c);--panel:light-dark(#ffffff,#1f2327);--ink:light-dark(#0d0f11,#eef1f3);
- --muted:light-dark(#4e5862,#9aa4ad);--line:light-dark(#b9c2ca,#30363c);--red:#e8251a;--pos:light-dark(#0f7a4f,#43c48a);
- --c0:#2563c9;--c1:#e8251a;--c2:#7a3fb0;--c3:#0f8a6a;--c4:#c27c0e;--c5:#5b6770}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Design system: .superdesign/design-system.md (sage paper, navy ink, strategy hues; Bricolage Grotesque + IBM Plex Sans).
+   The one bold element is the hero "issue line": every fund placed against the price it launched at. */
+:root{
+ --paper:#EEF2EE;--surface:#F8FAF7;--ink:#14222D;--muted:#5C6B74;--rule:#C9D3CD;--gain:#12805A;--loss:#C2344A;
+ --soft:#E2E8E3;--ochre-ink:#8A6408;
+ --s-hyb:#4053B5;--s-eq:#2A8BAE;--s-ex:#8A3F87;--s-aaa:#6B7B2C;--s-sec:#B7860F;--s-other:#7A8790;
+ --r-panel:10px;--r-ctl:8px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --paper:#0E1820;--surface:#14222D;--ink:#E6ECE8;--muted:#93A3AC;--rule:#263743;--gain:#3FBF8A;--loss:#F06A7E;
+ --soft:#1B2C38;--ochre-ink:#E2B54A;--s-hyb:#7C8CE8;--s-eq:#4FB3D6;--s-ex:#C27BBF;--s-aaa:#A3B65A;--s-sec:#E2B54A;color-scheme:dark}}
+:root[data-theme="dark"]{
+ --paper:#0E1820;--surface:#14222D;--ink:#E6ECE8;--muted:#93A3AC;--rule:#263743;--gain:#3FBF8A;--loss:#F06A7E;
+ --soft:#1B2C38;--ochre-ink:#E2B54A;--s-hyb:#7C8CE8;--s-eq:#4FB3D6;--s-ex:#C27BBF;--s-aaa:#A3B65A;--s-sec:#E2B54A;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:"Inter Tight",Inter,sans-serif;margin:0;line-height:1.05;text-wrap:balance}
-h1{font-size:clamp(30px,4.4vw,48px);font-weight:700}h2{font-size:clamp(22px,2.6vw,28px);font-weight:600;margin-bottom:10px}
-.band{padding:clamp(22px,3.5vw,44px) max(5vw,16px)}.band+.band{padding-top:0}.wrap{max-width:1240px;margin:0 auto}
-.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
-.sub{color:var(--muted);margin:8px 0 0;max-width:72ch}
-.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:var(--panel);border:1px solid var(--line);font-size:14px;white-space:nowrap}
-.dot{width:9px;height:9px;border-radius:50%;background:var(--c4)}.dot.ok{background:var(--pos)}.dot.err{background:var(--red)}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:18px}
-.kpi{background:var(--panel);padding:14px 16px}.kpi b{display:block;font:600 clamp(21px,2.4vw,28px)/1.1 "Inter Tight",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.kpi span{font-size:13px;color:var(--muted)}
-.panel{background:var(--panel);border:1px solid var(--line);padding:16px}
-.fig{position:relative;min-height:320px}.fig>div{position:absolute;inset:0}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:16px}
-.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
-button,select,input[type=file],input[type=search]{font:inherit;font-size:16px;min-height:44px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:8px 14px;border-radius:6px}
-button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
-:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-label.tog{display:inline-flex;gap:8px;align-items:center;font-size:15px;min-height:44px}label.tog input{width:20px;height:20px;accent-color:var(--red)}
-table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
-th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
-th{font-weight:600;color:var(--muted);font-size:13px;position:sticky;top:0;background:var(--panel);z-index:1}
-th:nth-child(-n+2),td:nth-child(-n+2){text-align:left}
-tbody tr{cursor:pointer}tbody tr:hover,tbody tr.sel{background:color-mix(in srgb,var(--c0) 12%,transparent)}
-td.neg{color:var(--red)}td.pos{color:var(--pos)}.muted{color:var(--muted);font-size:12px}
-.tag{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}
-.scroll{overflow:auto;max-height:560px}
-.note{font-size:13px;color:var(--muted)}.err{color:var(--red)}
-.empty{padding:28px;text-align:center;color:var(--muted)}
-details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip}
+h1,h2,h3,.display{font-family:"Bricolage Grotesque","IBM Plex Sans",sans-serif;font-variation-settings:"wdth" 90;margin:0;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,64px);font-weight:700;letter-spacing:-.02em;max-width:17ch}
+h2{font-size:clamp(22px,2.4vw,28px);font-weight:700;letter-spacing:-.01em}
+h3{font-size:20px;font-weight:600}
 a{color:inherit}
-@media(max-width:600px){.fig{min-height:280px}}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 max(4vw,16px)}
+.muted{color:var(--muted)}.gain{color:var(--gain)}.loss{color:var(--loss)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:18px;border-bottom:1px solid var(--rule)}
+.brand{white-space:nowrap;display:flex;align-items:center;gap:10px;font:700 22px/1 "Bricolage Grotesque",sans-serif;text-decoration:none}
+.brand svg{width:30px;height:30px}
+.tools{display:flex;align-items:center;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--rule);background:var(--surface);border-radius:99px;padding:6px 12px;font-size:14px;color:var(--muted);white-space:nowrap}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--s-sec)}.pill i.ok{background:var(--gain)}.pill i.err{background:var(--loss)}
+.iconbtn{width:40px;height:40px;border-radius:var(--r-ctl);border:1px solid var(--rule);background:var(--surface);cursor:pointer;display:grid;place-items:center}
+@media(max-width:560px){.pill .long{display:none}}
+
+/* hero */
+.hero{padding-block:clamp(28px,5vw,64px) clamp(20px,3vw,32px)}
+.hero p.lede{font-size:clamp(17px,1.6vw,20px);color:var(--muted);margin:16px 0 0;max-width:60ch}
+.hero p.lede b{color:var(--ink);font-weight:600}
+.strip{margin-top:clamp(22px,3vw,36px);background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-panel);padding:12px 8px 6px;position:relative}
+.strip svg{display:block;width:100%;overflow:visible}
+.strip .dot{cursor:pointer;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.strip .dot circle{stroke:var(--surface);stroke-width:1.5}
+.strip .dot.sel circle{stroke:var(--ink);stroke-width:2.5}
+.strip .dot:focus-visible circle{stroke:var(--ink);stroke-width:3}
+.strip .dim{opacity:.18}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--paper);font-size:13px;line-height:1.35;padding:7px 10px;border-radius:6px;white-space:nowrap;transform:translate(-50%,calc(-100% - 12px));opacity:0;transition:opacity .12s}
+.tip.on{opacity:1}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+
+/* workspace */
+.work{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:start;padding-bottom:28px}
+@media(max-width:1180px){.work{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-panel)}
+.listhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border-radius:99px;border:1px solid var(--rule);background:var(--surface);cursor:pointer;font-size:14px}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.controls input,.controls select{min-height:40px;border:1px solid var(--rule);background:var(--surface);border-radius:var(--r-ctl);padding:6px 12px;font-size:15px}
+.controls input{flex:1 1 200px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{font-weight:500;color:var(--muted);text-align:right;padding:10px 10px;border-bottom:1px solid var(--rule);white-space:nowrap;position:sticky;top:0;background:var(--surface);z-index:1}
+.tbl th button{all:unset;cursor:pointer}.tbl th button:focus-visible{outline:2px solid var(--ink)}
+.tbl th[aria-sort] button::after{content:" ↓";color:var(--ink)}.tbl th[aria-sort="ascending"] button::after{content:" ↑"}
+.tbl td{padding:9px 10px;border-bottom:1px solid var(--soft);text-align:right;white-space:nowrap;vertical-align:middle}
+.tbl th:nth-child(-n+2),.tbl td:nth-child(-n+2){text-align:left}
+.tbl td.name{white-space:normal;min-width:180px}
+.tbl td.name b{font-weight:600;display:block;line-height:1.3}
+.tbl td.name small{color:var(--muted);font-size:13px;display:flex;align-items:center;gap:6px;margin-top:2px}
+.tbl tbody tr{cursor:pointer}
+.tbl tbody tr:hover{background:var(--soft)}
+.tbl tbody tr.sel{background:var(--soft);box-shadow:inset 3px 0 0 var(--ink)}
+.tbl tbody tr:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.scroll{max-height:720px;overflow:auto;border-radius:var(--r-panel)}
+@media(max-width:720px){.tbl .opt{display:none}.tbl td.name{min-width:120px}}
+@media(max-width:560px){.tbl th,.tbl td{padding:8px 6px}.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}.chip{flex:none}.controls select{flex:1 1 30%}}
+.spark{display:block}
+.empty{padding:32px 16px;text-align:center;color:var(--muted)}
+
+/* grade badge */
+.g{display:inline-grid;place-items:center;min-width:34px;height:26px;padding:0 6px;border-radius:6px;font:700 14px/1 "Bricolage Grotesque",sans-serif;border:1.5px solid transparent}
+.g-Ap,.g-A{background:color-mix(in srgb,var(--gain) 16%,transparent);color:var(--gain)}
+.g-B{background:color-mix(in srgb,var(--ink) 9%,transparent);color:var(--ink)}
+.g-C{background:color-mix(in srgb,var(--s-sec) 20%,transparent);color:var(--ochre-ink)}
+.g-D{background:color-mix(in srgb,var(--loss) 15%,transparent);color:var(--loss)}
+.g-New{color:var(--muted);border-color:var(--rule);font:500 12px/1 "IBM Plex Sans",sans-serif}
+.g.prov{border-style:dashed;border-color:currentColor}
+
+/* detail */
+.detail{position:sticky;top:16px;padding:20px}
+@media(max-width:1180px){.detail{position:static}}
+.dhead{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.dhead h2{font-size:clamp(22px,2.2vw,28px)}
+.dhead p{margin:6px 0 0;color:var(--muted);font-size:14px}
+.big{display:grid;justify-items:end;flex:none}
+.big .g{min-width:64px;height:52px;font-size:30px;border-radius:10px}
+.big small{color:var(--muted);font-size:12px;margin-top:4px}
+.parts{display:grid;grid-template-columns:auto 1fr auto;gap:6px 12px;align-items:center;margin:16px 0 4px;font-size:14px}
+.bar{height:6px;border-radius:3px;background:var(--soft);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink);border-radius:3px;transition:width .4s ease}
+.gnote{font-size:13px;color:var(--muted);margin:6px 0 0}
+.tabs{display:inline-flex;border:1px solid var(--rule);border-radius:var(--r-ctl);overflow:hidden;margin:18px 0 6px}
+.tabs button{border:0;background:transparent;padding:7px 12px;cursor:pointer;font-size:14px;min-width:44px}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.fig{position:relative;height:240px}.fig.sm{height:120px}
+.fig>div{position:absolute;inset:0}
+.cmp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.cmp select{min-height:36px;border:1px solid var(--rule);background:var(--surface);border-radius:var(--r-ctl);padding:4px 8px;font-size:14px;max-width:100%}
+.cmp .chip{min-height:30px;padding:3px 10px;font-size:13px}
+.figs{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:8px;overflow:hidden;margin-top:14px}
+.figs div{background:var(--surface);padding:10px 12px}
+.figs b{display:block;font:600 20px/1.1 "Bricolage Grotesque",sans-serif}
+.figs span{font-size:12px;color:var(--muted)}
+@media(max-width:480px){.figs{grid-template-columns:repeat(2,1fr)}}
+.sub{font-size:14px;color:var(--muted);margin:16px 0 4px}
+
+/* map + notes */
+.section{padding-block:12px 28px}
+.maphead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:12px}
+.maphead p{margin:6px 0 0;color:var(--muted);font-size:15px;max-width:70ch}
+.mapbox{padding:12px}.mapbox .fig{height:clamp(320px,42vw,480px)}
+details.panel{padding:4px 20px;margin-bottom:12px}
+details summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:600}
+details .body{padding:0 0 16px;max-width:75ch}
+details table{border-collapse:collapse;font-size:14px;margin:8px 0}
+details td,details th{border-bottom:1px solid var(--soft);padding:6px 12px 6px 0;text-align:left}
+.foot{padding-block:12px 48px;font-size:13px;color:var(--muted)}
+.foot p{margin:4px 0;max-width:90ch}
+.upload{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.upload input,.upload button{min-height:40px;border:1px solid var(--rule);background:var(--surface);border-radius:var(--r-ctl);padding:6px 12px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
 </head>
 <body>
-<section class="band"><div class="wrap">
- <div class="top">
-  <div><h1>SIF Monitor: live NAVs for India's Specialised Investment Funds</h1>
-   <p class="sub">NAVs are pulled from AMFI every evening by a GitHub Action. Returns, volatility, Sharpe and drawdowns are calculated in Python (pandas) in your browser.</p></div>
-  <span class="chip" id="pystatus"><i class="dot"></i><span>Starting Python…</span></span>
+<header class="wrap top">
+ <a class="brand" href="./" aria-label="SIF Monitor home"><svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="7" fill="currentColor"/><path d="M5 18h6l2-7 4 12 2-5h6" fill="none" stroke="var(--paper)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>SIF Monitor</a>
+ <div class="tools"><span class="pill" id="status" role="status"><i></i><span>Starting Python</span></span>
+  <button class="iconbtn" id="theme" type="button" aria-label="Switch light or dark theme"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg></button></div>
+</header>
+
+<main>
+<section class="wrap hero" aria-labelledby="h1">
+ <h1 id="h1">SIFs, measured against the price they launched at</h1>
+ <p class="lede" id="lede">Loading daily NAVs from AMFI…</p>
+ <div class="strip" id="strip"><svg id="stripsvg" height="150" role="group" aria-label="Each fund's return versus its issue price"></svg><div class="tip" id="tip"></div></div>
+ <div class="legend" id="legend"></div>
+</section>
+
+<section class="wrap work" aria-label="Funds">
+ <div>
+  <div class="listhead"><h2>Funds</h2><span class="muted" id="count"></span></div>
+  <div class="chips" id="cats" role="group" aria-label="Strategy"></div>
+  <div class="controls">
+   <input type="search" id="q" placeholder="Search fund or AMC" aria-label="Search fund or AMC">
+   <select id="plan" aria-label="Plan"><option value="Direct">Direct plans</option><option value="Regular">Regular plans</option><option value="">All plans</option></select>
+   <select id="opt" aria-label="Option"><option value="growth">Growth options</option><option value="">All options</option></select>
+   <select id="gradeF" aria-label="Opus grade"><option value="">All grades</option><option value="A">A+ and A</option><option value="B">B</option><option value="CD">C and D</option><option value="New">New</option></select>
+  </div>
+  <div class="panel scroll"><table class="tbl" id="tbl">
+   <thead><tr><th data-k="grade_score"><button type="button">Grade</button></th><th data-k="scheme"><button type="button">Fund</button></th>
+    <th data-k="nav" class="opt"><button type="button">NAV ₹</button></th><th data-k="chg_1d" class="opt"><button type="button">1D</button></th>
+    <th data-k="r_3m"><button type="button">3M</button></th><th data-k="vs_issue"><button type="button">vs issue</button></th><th class="opt">90 days</th></tr></thead>
+   <tbody><tr><td colspan="7" class="empty">Loading funds…</td></tr></tbody></table></div>
  </div>
- <div class="kpis" id="kpis"><div class="kpi"><b>…</b><span>Loading NAV history</span></div></div>
-</div></section>
 
-<section class="band"><div class="wrap">
- <div class="grid2">
-  <div class="panel"><h2 id="seltitle">Select a fund</h2><p class="note" id="selnote">Click any row in the table below.</p>
-   <div class="fig"><div id="navplot"></div></div></div>
-  <div class="panel"><h2>Drawdown from peak</h2><p class="note" id="ddnote">How far the NAV is below its running high.</p>
-   <div class="fig"><div id="ddplot"></div></div></div>
- </div>
- <div class="ctrl" id="catbtns" role="group" aria-label="Category filter"></div>
- <div class="ctrl">
-  <select id="plan" aria-label="Plan"><option value="Direct">Direct plans</option><option value="Regular">Regular plans</option><option value="">All plans</option></select>
-  <label class="tog"><input type="checkbox" id="growth" checked> Growth options only</label>
-  <input type="search" id="q" placeholder="Search fund or AMC" aria-label="Search fund or AMC">
-  <select id="sort" aria-label="Sort by"><option value="vs_issue">Sort: vs issue price</option><option value="chg_1d">Sort: 1-day change</option>
-   <option value="ret">Sort: tracked return</option><option value="sharpe">Sort: Sharpe</option><option value="mdd">Sort: max drawdown (smallest first)</option><option value="scheme">Sort: name</option></select>
- </div>
- <div class="panel scroll"><table id="live"><thead><tr>
-  <th>Fund</th><th>Plan / option</th><th>NAV ₹</th><th>NAV date</th><th>1D</th><th>vs issue</th><th>Tracked return</th><th>Vol</th><th>Sharpe</th><th>Max DD</th><th>Days tracked</th>
- </tr></thead><tbody><tr><td colspan="11" class="empty">Loading…</td></tr></tbody></table></div>
- <p class="note">"vs issue" is the return since launch at the NFO price (₹10 for most SIFs, ₹1,000 for a few). "Tracked return", volatility, Sharpe (risk-free rate 5.33%) and drawdown cover only the days in this app's history. Volatility and Sharpe need at least 20 daily NAVs.</p>
-</div></section>
+ <aside class="panel detail" id="detail" aria-live="polite">
+  <div class="dhead"><div><h2 id="dname">Pick a fund</h2><p id="dmeta">Tap a dot above or a row in the list.</p></div>
+   <div class="big" id="dgrade"></div></div>
+  <div class="parts" id="dparts"></div><p class="gnote" id="dgnote"></p>
+  <div class="tabs" id="range" role="group" aria-label="Chart range">
+   <button type="button" data-r="30">1M</button><button type="button" data-r="91">3M</button><button type="button" data-r="182">6M</button><button type="button" data-r="365">1Y</button><button type="button" data-r="0" aria-pressed="true">All</button></div>
+  <div class="cmp" id="cmp"><select id="cmpsel" aria-label="Add a fund to compare"><option value="">Compare with…</option></select></div>
+  <div class="fig"><div id="navplot"></div></div>
+  <p class="sub" id="ddlabel">Drawdown from peak</p>
+  <div class="fig sm"><div id="ddplot"></div></div>
+  <div class="figs" id="dfigs"></div>
+ </aside>
+</section>
 
-<section class="band"><div class="wrap panel">
- <h2>Backfill history</h2>
- <p class="sub" style="margin-top:0">Upload NAV history text files from <a href="https://www.amfiindia.com/sif/latest-nav/nav-history">AMFI's SIF NAV history page</a> (up to 90 days per download) or any CSV with date and NAV columns. They merge with the history above in your browser only. To keep them, download the merged CSV and commit it as <code>data/nav_history.csv</code>.</p>
- <div class="ctrl"><input type="file" id="files" multiple accept=".txt,.csv,text/plain" aria-label="NAV files">
-  <button type="button" id="dl">Download merged CSV</button></div>
- <p class="note" id="upmsg"></p>
-</div></section>
+<section class="wrap section" aria-labelledby="maph">
+ <div class="maphead"><div><h2 id="maph">Risk against return</h2><p id="mapnote">Annualised volatility against annualised return since launch, Direct growth plans with 60+ days of NAVs. Bigger dots have longer histories. Tap a dot to open the fund.</p></div>
+  <div class="tabs" id="mapsrc" role="group" aria-label="Map data"><button type="button" data-m="live" aria-pressed="true">Live from AMFI</button><button type="button" data-m="snap">Research snapshot</button></div></div>
+ <div class="panel mapbox"><div class="fig"><div id="map"></div></div></div>
+</section>
 
-<section class="band"><div class="wrap panel">
- <h2>Research snapshot: risk vs return (26 Nov 2026)</h2>
- <p class="note" style="margin:0 0 8px">Full-history returns (Direct plans) and SIFPrime volatility and Sharpe for 38 strategies. Bubble size is AUM. Hollow bubbles have under 6 months of history.</p>
- <div class="fig" style="min-height:420px"><div id="map"></div></div>
- <div class="kpis" id="snapkpis"></div>
-</div></section>
+<section class="wrap section" aria-label="Notes">
+ <details class="panel"><summary>How the Opus grade works</summary><div class="body">
+  <p>The Opus grade ranks each fund against the other SIFs on four things from its own NAV history. Each is scored 0 to 100 as a percentile, half against funds of the same strategy and half against all SIFs (strategies with fewer than three graded funds use all SIFs only). The weighted total sets the grade.</p>
+  <table><tr><th>Part</th><th>What it measures</th><th>Weight</th></tr>
+   <tr><td>Risk-adjusted return</td><td>Sharpe ratio (risk-free rate 5.33%)</td><td>35%</td></tr>
+   <tr><td>Drawdown</td><td>Smallest worst fall from a peak scores highest</td><td>25%</td></tr>
+   <tr><td>Consistency</td><td>Share of calendar months with a gain</td><td>20%</td></tr>
+   <tr><td>Return</td><td>Annualised return since its first NAV</td><td>20%</td></tr></table>
+  <p>Bands: A+ 80 and above, A 65 to 79, B 45 to 64, C 30 to 44, D below 30. Funds with under 60 days of NAVs show <b>New</b>. Grades on under 6 months of history have a dashed outline: they are provisional and move more. The grade is relative, so a D means weak next to other SIFs, not that a fund lost money. It is a screening aid, not investment advice.</p>
+ </div></details>
+ <details class="panel"><summary>Add older NAV files</summary><div class="body">
+  <p>The history is filled automatically every evening. To test other data, upload AMFI SIF NAV text files or any CSV with date and NAV columns. They merge in your browser only.</p>
+  <div class="upload"><input type="file" id="files" multiple accept=".txt,.csv,text/plain" aria-label="NAV files"><button type="button" id="dl">Download merged CSV</button></div>
+  <p class="muted" id="upmsg"></p></div></details>
+</section>
+</main>
 
-<section class="band"><div class="wrap">
- <p class="note">Data: AMFI SIF NAV files (portal.amfiindia.com). Snapshot returns from sifindia.com, volatility and Sharpe from SIFPrime. SIF minimum investment is ₹10 lakh per AMC. This is a monitoring tool, not investment advice. Check each fund's ISID for liquidity and redemption terms.</p>
- <p class="note" id="updated"></p>
-</div></section>
+<footer class="wrap foot">
+ <p>Data: AMFI SIF NAVs (amfiindia.com), fetched every evening. Research snapshot: sifindia.com and SIFPrime, 26 Nov 2026. SIF minimum investment is ₹10 lakh per AMC; check each fund's ISID for liquidity and redemption terms. This is a monitoring tool, not investment advice.</p>
+ <p id="updated"></p>
+</footer>
 
 <script>
 {
 const CATS=["Hybrid Long-Short","Equity Long-Short","Equity Ex-Top 100","Active Asset Allocator","Sector Rotation"];
-const COL=["var(--c0)","var(--c1)","var(--c2)","var(--c3)","var(--c4)"];
+const CVAR=["--s-hyb","--s-eq","--s-ex","--s-aaa","--s-sec"];
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const pct=(v,d=2)=>v==null?"–":(v>0?"+":"")+(v*100).toFixed(d)+"%";
-const pctRaw=(v,d=2)=>v==null?"–":(v>0?"+":"")+v.toFixed(d)+"%";
-const cls=v=>v==null?"":v<0?"neg":v>0?"pos":"";
-const colOf=c=>{const i=CATS.indexOf(c);return i<0?"var(--c5)":COL[i];};
-const inr=v=>v==null?"–":Math.round(v).toLocaleString("en-IN");
-let py=null,live=[],snap=null,selected=null;
-const state={cat:"All",plan:"Direct",growth:true,q:"",sort:"vs_issue"};
+const pct=(v,d=1)=>v==null?"–":(v>0?"+":v<0?"−":"")+Math.abs(v*100).toFixed(d)+"%";
+const cls=v=>v==null?"":v<0?"loss":v>0?"gain":"";
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const catVar=c=>{const i=CATS.indexOf(c);return i<0?"--s-other":CVAR[i];};
+const catCol=c=>css(catVar(c));
+const short=s=>String(s).replace(/\s*Long\s*-?\s*Short\s*(Fund|SIF)?\s*$/i,"").replace(/\s+Fund$/i,"").trim();
+const gcls=g=>"g g-"+(g==="A+"?"Ap":g);
+const badge=r=>`<span class="${gcls(r.grade)}${r.grade_provisional&&r.grade!=="New"?" prov":""}" title="${r.grade==="New"?"Under 60 days of NAVs":`Opus score ${r.grade_score}/100${r.grade_provisional?", provisional":""}`}">${esc(r.grade)}</span>`;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-function resolve(p){const s=document.createElement("span");s.style.color=p;document.body.appendChild(s);const c=getComputedStyle(s).color;s.remove();return c;}
-function theme(){return{ink:resolve("var(--ink)"),muted:resolve("var(--muted)"),line:resolve("var(--line)"),red:resolve("var(--red)"),cols:COL.map(resolve)};}
-function layout(t,el,ysuf){const n=el.clientWidth<480;return{paper_bgcolor:"rgba(0,0,0,0)",plot_bgcolor:"rgba(0,0,0,0)",
- font:{family:"Inter, sans-serif",color:t.ink,size:n?11:13},margin:{l:54,r:12,t:10,b:40},
- xaxis:{gridcolor:t.line,zerolinecolor:t.muted},yaxis:{gridcolor:t.line,zerolinecolor:t.muted,ticksuffix:ysuf||""},showlegend:false};}
+let py=null,live=[],sparks={},snap=null,sel=null,mapMode="live";
+const S={cat:"All",plan:"Direct",opt:"growth",grade:"",q:"",sort:"grade_score",dir:-1,range:0,cmp:[]};
+const seriesCache={};
+
+function status(t,c){$("status").innerHTML=`<i class="${c||""}"></i><span>${t}</span>`;}
+const isDG=r=>/direct/i.test(r.plan)&&/growth/i.test(r.option);
+
+/* ---------- filters + list ---------- */
+function filtered(){const q=S.q.toLowerCase();
+ let d=live.filter(r=>(S.cat==="All"||r.category===S.cat)&&(!S.plan||String(r.plan).includes(S.plan))
+  &&(!S.opt||/growth/i.test(r.option))&&(!q||(r.scheme+" "+r.amc).toLowerCase().includes(q))
+  &&(!S.grade||(S.grade==="A"?/^A/.test(r.grade):S.grade==="CD"?/^[CD]$/.test(r.grade):r.grade===S.grade)));
+ const k=S.sort;d.sort((a,b)=>{if(k==="scheme")return S.dir*a.scheme.localeCompare(b.scheme);
+  const x=a[k],y=b[k];if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;return S.dir*(x-y);});
+ return d;}
+
+function sparkSvg(code,w=96,h=26){const v=sparks[code];if(!v||v.length<2)return"";
+ const lo=Math.min(...v),hi=Math.max(...v),span=hi-lo||1;
+ const pts=v.map((y,i)=>`${(i/(v.length-1)*w).toFixed(1)},${(h-2-(y-lo)/span*(h-4)).toFixed(1)}`).join(" ");
+ const up=v[v.length-1]>=v[0];
+ return `<svg class="spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="var(${up?"--gain":"--loss"})" stroke-width="1.5" stroke-linejoin="round"/></svg>`;}
+
+function drawList(){const d=filtered(),tb=$("tbl").tBodies[0];
+ $("count").textContent=`${d.length} shown`;
+ document.querySelectorAll("#tbl th[data-k]").forEach(th=>{if(th.dataset.k===S.sort)th.setAttribute("aria-sort",S.dir<0?"descending":"ascending");else th.removeAttribute("aria-sort");});
+ if(!live.length){tb.innerHTML='<tr><td colspan="7" class="empty">No NAVs yet. The nightly update fills this in.</td></tr>';return;}
+ tb.innerHTML=d.map(r=>`<tr tabindex="0" data-code="${esc(r.code)}" class="${r.code===sel?"sel":""}" aria-selected="${r.code===sel}">
+  <td>${badge(r)}</td>
+  <td class="name"><b>${esc(short(r.scheme))}</b><small><i class="sw" style="background:var(${catVar(r.category)})"></i>${esc(r.category||"Other")}${S.plan?"":", "+esc(String(r.plan).replace(" Plan",""))}${S.opt?"":", "+esc(r.option.toLowerCase())}</small></td>
+  <td class="opt">${r.nav.toFixed(r.nav>100?2:4)}</td><td class="opt ${cls(r.chg_1d)}">${pct(r.chg_1d,2)}</td>
+  <td class="${cls(r.r_3m)}">${pct(r.r_3m)}</td><td class="${cls(r.vs_issue)}"><b>${pct(r.vs_issue)}</b></td><td class="opt">${sparkSvg(r.code)}</td></tr>`).join("")
+  ||'<tr><td colspan="7" class="empty">No funds match these filters. Clear the search or pick All strategies.</td></tr>';}
+
+function drawCats(){const n=c=>live.filter(r=>isDG(r)&&(c==="All"||r.category===c)).length;
+ $("cats").innerHTML=["All",...CATS].map(c=>`<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${c===S.cat}">${c==="All"?"All strategies":`<i class="sw" style="background:var(${catVar(c)})"></i>${esc(c)}`} <span class="muted">${n(c)}</span></button>`).join("");}
+
+/* ---------- hero strip (beeswarm) ---------- */
+let stripPlaced=false;
+function drawStrip(){const svg=$("stripsvg"),d=live.filter(isDG);if(!d.length){svg.innerHTML="";return;}
+ const W=svg.clientWidth||800,pad=28,r=W<520?6:8,gap=r*2+2;
+ const lo=Math.min(-0.08,Math.floor(Math.min(...d.map(x=>x.vs_issue))*20)/20),hi=Math.max(0.1,Math.ceil(Math.max(...d.map(x=>x.vs_issue))*20)/20);
+ const X=v=>pad+(v-lo)/(hi-lo)*(W-2*pad);const x0=X(0);
+ const placed=[];const pts=d.slice().sort((a,b)=>a.vs_issue-b.vs_issue).map(f=>{const x=X(f.vs_issue);
+  for(let k=0;k<40;k++){const y=(k%2?1:-1)*Math.ceil(k/2)*gap;if(placed.every(p=>Math.hypot(p.x-x,p.y-y)>=gap-0.5)){placed.push({x,y});return{f,x,y};}}placed.push({x,y:0});return{f,x,y:0};});
+ const ext=Math.max(...pts.map(p=>Math.abs(p.y)))+r+4,mid=Math.max(46,ext+18),H=mid+ext+30;svg.setAttribute("height",H);
+ const ticks=[];for(let t=Math.ceil(lo*10)/10;t<=hi+1e-9;t+=0.1)ticks.push(+t.toFixed(2));if(!ticks.includes(0))ticks.push(0);
+ const filt=new Set(filtered().map(x=>x.code));
+ svg.innerHTML=`<line x1="${pad}" x2="${W-pad}" y1="${mid}" y2="${mid}" stroke="var(--rule)"/>
+  ${ticks.map(t=>`<text x="${X(t)}" y="${H-6}" text-anchor="middle" font-size="12" fill="var(--muted)">${t===0?"0%":(t>0?"+":"−")+Math.abs(t*100).toFixed(0)+"%"}</text><line x1="${X(t)}" x2="${X(t)}" y1="${H-24}" y2="${H-20}" stroke="var(--muted)"/>`).join("")}
+  <line x1="${x0}" x2="${x0}" y1="8" y2="${H-24}" stroke="var(--ink)" stroke-dasharray="3 3"/>
+  <text x="${x0+6}" y="16" font-size="12" fill="var(--ink)">Issue price</text>
+  ${pts.map(p=>`<g class="dot${p.f.code===sel?" sel":""}${filt.has(p.f.code)?"":" dim"}" tabindex="0" role="button" aria-label="${esc(p.f.scheme)}, ${pct(p.f.vs_issue)} versus issue price, grade ${p.f.grade}" data-code="${esc(p.f.code)}" data-x="${p.x}" data-y="${mid+p.y}" style="transform:translate(${stripPlaced||reduce?p.x:x0}px,${stripPlaced||reduce?mid+p.y:mid}px)"><circle r="${r}" fill="var(${catVar(p.f.category)})"/></g>`).join("")}`;
+ if(!stripPlaced&&!reduce){requestAnimationFrame(()=>requestAnimationFrame(()=>svg.querySelectorAll(".dot").forEach((g,i)=>{g.style.transitionDelay=(i*12)+"ms";g.style.transform=`translate(${g.dataset.x}px,${g.dataset.y}px)`;})));}
+ stripPlaced=true;}
+function stripTip(e){const g=e.target.closest(".dot"),tip=$("tip");if(!g){tip.classList.remove("on");return;}
+ const f=live.find(x=>x.code===g.dataset.code);const box=$("strip").getBoundingClientRect(),sb=$("stripsvg").getBoundingClientRect();
+ tip.innerHTML=`<b>${esc(short(f.scheme))}</b><br>${pct(f.vs_issue)} vs ₹${f.issue>=1000?"1,000":"10"} issue, grade ${esc(f.grade)}`;
+ tip.style.left=(sb.left-box.left+ +g.dataset.x)+"px";tip.style.top=(sb.top-box.top+ +g.dataset.y)+"px";tip.classList.add("on");}
+
+function drawHero(){const d=live.filter(isDG);if(!d.length){$("lede").textContent="No NAVs yet. The nightly update fills this in.";return;}
+ const last=d.map(r=>r.nav_date).sort().pop(),up=d.filter(r=>r.vs_issue>0).length;
+ const today=d.filter(r=>r.nav_date===last&&r.chg_1d!=null),avg=today.reduce((s,r)=>s+r.chg_1d,0)/(today.length||1);
+ const top=d.filter(r=>/^A/.test(r.grade)).length;
+ $("h1").textContent=`${d.length} SIFs, measured against the price they launched at`;
+ $("lede").innerHTML=`<b>${up} of ${d.length}</b> trade above their issue price. On ${new Date(last).toLocaleDateString("en-IN",{day:"numeric",month:"short"})} the average fund moved <b class="${cls(avg)}">${pct(avg,2)}</b>. <b>${top}</b> earn an Opus grade of A or A+.`;
+ status(`<span class="long">NAVs to </span>${new Date(last).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})}<span class="long">, Python ready</span>`,"ok");
+ $("legend").innerHTML=CATS.map(c=>`<span><i class="sw" style="background:var(${catVar(c)})"></i>${esc(c)}</span>`).join("")+`<span class="muted">Direct growth plans, one dot each</span>`;
+ drawStrip();}
+
+/* ---------- detail ---------- */
+function getSeries(code){if(!seriesCache[code])seriesCache[code]=JSON.parse(py.globals.get("series_json")(code));return seriesCache[code];}
+function cut(s){if(!S.range)return s;const end=new Date(s.dates[s.dates.length-1]);end.setDate(end.getDate()-S.range);const lim=end.toISOString().slice(0,10);
+ let i=s.dates.findIndex(d=>d>=lim);if(i<0)i=0;if(i>0&&s.dates[i]>lim)i--;return{dates:s.dates.slice(i),nav:s.nav.slice(i)};}
+function plotBase(el,ysuf){const t={ink:css("--ink"),muted:css("--muted"),rule:css("--rule")};const n=el.clientWidth<420;
+ return{paper_bgcolor:"rgba(0,0,0,0)",plot_bgcolor:"rgba(0,0,0,0)",font:{family:"IBM Plex Sans, sans-serif",color:t.muted,size:n?11:12},
+  margin:{l:48,r:8,t:8,b:28},xaxis:{gridcolor:"rgba(0,0,0,0)",linecolor:t.rule,tickcolor:t.rule,fixedrange:true},
+  yaxis:{gridcolor:t.rule,zeroline:false,ticksuffix:ysuf||"",fixedrange:true},showlegend:false,hoverlabel:{bgcolor:t.ink,bordercolor:t.ink,font:{color:css("--paper"),family:"IBM Plex Sans"}}};}
 const cfg={displayModeBar:false,responsive:true};
-function setStatus(txt,c){$("pystatus").innerHTML=`<i class="dot ${c||""}"></i><span>${esc(txt)}</span>`;}
 
-function catButtons(){$("catbtns").innerHTML=["All",...CATS].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===state.cat}">${c==="All"?"All categories":`<span class="tag" style="background:${colOf(c)}"></span>${esc(c)}`}</button>`).join("");}
+function showFund(code,scroll){if(!py)return;const r=live.find(x=>x.code===code);if(!r)return;sel=code;
+ S.cmp=S.cmp.filter(c=>c!==code);try{history.replaceState(null,"","#"+encodeURIComponent(code));}catch(e){}
+ $("dname").textContent=short(r.scheme);
+ $("dmeta").textContent=`${r.amc}, ${r.category||"Other"}. ${String(r.plan).replace(" Plan","")} ${r.option.toLowerCase()}. NAV ₹${r.nav.toFixed(4)} on ${r.nav_date}, ${pct(r.vs_issue,2)} vs ₹${r.issue>=1000?"1,000":"10"} issue.`;
+ $("dgrade").innerHTML=`${badge(r)}<small>${r.grade==="New"?"Under 60 days":`Opus score ${r.grade_score}/100`}</small>`;
+ const P=r.grade_parts,L={sharpe:"Risk-adjusted return",mdd:"Drawdown",pos_months:"Consistency",ann_ret:"Return"};
+ $("dparts").innerHTML=P?Object.keys(L).map(k=>`<span>${L[k]}</span><span class="bar"><i style="width:${P[k]}%"></i></span><span class="muted">${P[k]}</span>`).join(""):"";
+ $("dgnote").textContent=r.grade==="New"?`Graded once it has 60 days of NAVs (${r.days} so far).`:r.grade_provisional?`Provisional: only ${r.days} days of history, so the grade can move a lot.`:`Ranked against ${r.category||"all"} SIFs and all SIFs on ${r.days} days of NAVs.`;
+ const F=[[pct(r.vol,2),"Volatility, annualised"],[r.sharpe==null?"–":r.sharpe.toFixed(2),"Sharpe ratio"],[pct(r.mdd,2),"Max drawdown"],[r.days,"Days tracked"],
+  [pct(r.r_1m),"1 month"],[pct(r.r_3m),"3 months"],[pct(r.r_6m),"6 months"],[pct(r.r_1y),"1 year"]];
+ $("dfigs").innerHTML=F.map(([b,s])=>`<div><b class="${/^[+−]/.test(b)?(b[0]==="+"?"gain":"loss"):""}">${esc(b)}</b><span>${s}</span></div>`).join("");
+ drawCmpSel();drawCharts();drawList();drawStrip();
+ if(scroll&&innerWidth<=1180)$("detail").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});}
 
-function filtered(){const q=state.q.toLowerCase();let d=live.filter(r=>(state.cat==="All"||r.category===state.cat)
- &&(!state.plan||String(r.plan).includes(state.plan))&&(!state.growth||/growth/i.test(r.option))
- &&(!q||(r.scheme+" "+r.amc).toLowerCase().includes(q)));
- const k=state.sort;d.sort((a,b)=>{if(k==="scheme")return a.scheme.localeCompare(b.scheme);
-  const x=a[k],y=b[k];if(x==null)return 1;if(y==null)return -1;return y-x;});return d;}
+function drawCmpSel(){const opts=live.filter(r=>isDG(r)&&r.code!==sel&&!S.cmp.includes(r.code)).sort((a,b)=>a.scheme.localeCompare(b.scheme));
+ $("cmp").innerHTML=`<select id="cmpsel" aria-label="Add a fund to compare" ${S.cmp.length>=3?"disabled":""}><option value="">${S.cmp.length>=3?"Up to 3 funds":"Compare with…"}</option>${opts.map(r=>`<option value="${esc(r.code)}">${esc(short(r.scheme))}</option>`).join("")}</select>`
+  +S.cmp.map(c=>{const f=live.find(x=>x.code===c);return`<button type="button" class="chip" data-rm="${esc(c)}" aria-label="Stop comparing ${esc(f.scheme)}"><i class="sw" style="background:var(${catVar(f.category)})"></i>${esc(short(f.scheme))} ✕</button>`;}).join("");}
 
-function drawKpis(){const d=live.filter(r=>/direct/i.test(r.plan)&&/growth/i.test(r.option));
- if(!d.length){$("kpis").innerHTML='<div class="kpi"><b>No NAVs yet</b><span>Run the "Update SIF NAVs" workflow once, or upload AMFI files below.</span></div>';return;}
- const last=d.map(r=>r.nav_date).sort().pop();const up=d.filter(r=>r.vs_issue>0).length;
- const best=d.slice().sort((a,b)=>b.vs_issue-a.vs_issue)[0];const worst=d.slice().sort((a,b)=>a.vs_issue-b.vs_issue)[0];
- const today=d.filter(r=>r.nav_date===last&&r.chg_1d!=null);const avg=today.length?today.reduce((s,r)=>s+r.chg_1d,0)/today.length:null;
- $("kpis").innerHTML=[[last,"latest NAV date"],[d.length,"Direct growth options tracked"],[`${up} of ${d.length}`,"above issue price"],
-  [pct(avg),"average 1-day move"],[pct(best.vs_issue,1),`best vs issue: ${esc(best.scheme)}`],[pct(worst.vs_issue,1),`weakest: ${esc(worst.scheme)}`]]
-  .map(([b,s])=>`<div class="kpi"><b>${esc(b)}</b><span>${s}</span></div>`).join("");}
+function drawCharts(){if(!sel)return;const r=live.find(x=>x.code===sel),s=cut(getSeries(sel));const el=$("navplot"),el2=$("ddplot");
+ const mode=s.dates.length<3?"lines+markers":"lines";let traces,L=plotBase(el);
+ if(S.cmp.length){const rebase=(x)=>x.nav.map(v=>+(v/x.nav[0]*100).toFixed(2));
+  const palette=["--ink","--s-ex","--s-sec","--s-eq"];
+  traces=[sel,...S.cmp].map((c,i)=>{const f=live.find(x=>x.code===c),x=cut(getSeries(c));return{type:"scatter",mode,x:x.dates,y:rebase(x),name:short(f.scheme),
+   line:{color:css(palette[i]),width:i?1.6:2.4},hovertemplate:`${esc(short(f.scheme))}<br>%{x}: %{y:.1f}<extra></extra>`};});
+  L.shapes=[{type:"line",xref:"paper",x0:0,x1:1,y0:100,y1:100,line:{color:css("--muted"),dash:"dot",width:1}}];
+  L.showlegend=true;L.legend={orientation:"h",y:1.12,x:0,font:{size:12}};L.margin.t=30;}
+ else{traces=[{type:"scatter",mode,x:s.dates,y:s.nav,line:{color:catCol(r.category),width:2.2},fill:"none",hovertemplate:"%{x}<br>₹%{y:.4f}<extra></extra>"}];
+  const iss=r.issue,ymin=Math.min(...s.nav),ymax=Math.max(...s.nav);
+  if(iss>=ymin-(ymax-ymin)*0.6)L.shapes=[{type:"line",xref:"paper",x0:0,x1:1,y0:iss,y1:iss,line:{color:css("--muted"),dash:"dot",width:1}}],
+   L.annotations=[{xref:"paper",x:1,y:iss,text:"issue price",showarrow:false,xanchor:"right",yanchor:"bottom",font:{size:11,color:css("--muted")}}];}
+ Plotly.react(el,traces,L,cfg);
+ let pk=-Infinity;const dd=s.nav.map(v=>{pk=Math.max(pk,v);return+((v/pk-1)*100).toFixed(2);});const L2=plotBase(el2,"%");L2.margin.t=4;
+ Plotly.react(el2,[{type:"scatter",mode,x:s.dates,y:dd,fill:"tozeroy",fillcolor:css("--loss")+"33",line:{color:css("--loss"),width:1.4},hovertemplate:"%{x}<br>%{y:.2f}%<extra></extra>"}],L2,cfg);
+ $("ddlabel").textContent=`Drawdown from peak${S.range?" in this range":""}: worst ${Math.min(...dd).toFixed(2)}%, now ${dd[dd.length-1].toFixed(2)}%`;}
 
-function drawLive(){const d=filtered();const tb=$("live").tBodies[0];
- if(!live.length){tb.innerHTML='<tr><td colspan="11" class="empty">No NAV history yet. The GitHub Action fills it every evening, or upload AMFI files below.</td></tr>';return;}
- tb.innerHTML=d.map(r=>`<tr data-code="${esc(r.code)}" class="${r.code===selected?"sel":""}"><td><span class="tag" style="background:${colOf(r.category)}"></span>${esc(r.scheme)}<br><span class="muted">${esc(r.amc)}${r.category?" · "+esc(r.category):""}</span></td>
-  <td>${esc(String(r.plan).replace(" Plan",""))} · ${esc(r.option)}</td><td>${r.nav.toFixed(4)}</td><td>${esc(r.nav_date)}</td>
-  <td class="${cls(r.chg_1d)}">${pct(r.chg_1d)}</td><td class="${cls(r.vs_issue)}">${pct(r.vs_issue)}</td><td class="${cls(r.ret)}">${pct(r.ret)}</td>
-  <td>${r.vol==null?"–":(r.vol*100).toFixed(2)+"%"}</td><td class="${cls(r.sharpe)}">${r.sharpe==null?"–":r.sharpe.toFixed(2)}</td>
-  <td class="${r.mdd<0?"neg":""}">${pct(r.mdd)}</td><td>${r.days}</td></tr>`).join("")||'<tr><td colspan="11" class="empty">No funds match these filters.</td></tr>';}
+/* ---------- risk map ---------- */
+function drawMap(){const el=$("map"),n=el.clientWidth<560;let traces,L=plotBase(el,"%");L.margin={l:54,r:12,t:10,b:n?110:70};
+ L.xaxis.ticksuffix="%";L.xaxis.gridcolor=css("--rule");L.xaxis.title={text:"Annualised volatility",font:{size:12}};L.yaxis.title={text:mapMode==="live"?"Annualised return":"Return since launch",font:{size:12}};
+ L.showlegend=true;L.legend={orientation:"h",y:n?-0.32:-0.18,x:0};L.hovermode="closest";
+ if(mapMode==="live"){const d=live.filter(r=>isDG(r)&&r.vol!=null&&r.ann_ret!=null);
+  traces=CATS.map(c=>{const g=d.filter(r=>r.category===c);return{type:"scatter",mode:"markers+text",name:c,x:g.map(r=>r.vol*100),y:g.map(r=>r.ann_ret*100),
+   text:g.map(r=>n?"":r.grade),textposition:"middle center",textfont:{size:10,color:"#fff",family:"Bricolage Grotesque"},customdata:g.map(r=>[r.code,short(r.scheme),r.sharpe,r.days,r.grade]),
+   hovertemplate:"<b>%{customdata[1]}</b><br>Return %{y:.1f}%, volatility %{x:.1f}%<br>Sharpe %{customdata[2]:.2f}, %{customdata[3]} days, grade %{customdata[4]}<extra></extra>",
+   marker:{color:catCol(c),size:g.map(r=>(n?10:14)+Math.sqrt(r.days)/(n?2.4:1.6)),line:{width:g.map(r=>r.code===sel?3:1),color:g.map(r=>r.code===sel?css("--ink"):css("--surface"))},opacity:.9}};});
+  $("mapnote").textContent="Annualised volatility against annualised return since launch, Direct growth plans with 60+ days of NAVs. Letters are Opus grades and bigger dots have longer histories. Tap a dot to open the fund.";}
+ else{if(!snap)return;traces=CATS.map(c=>{const g=snap.rows.filter(r=>r.cat===c&&r.vol!=null);return{type:"scatter",mode:"markers",name:c,x:g.map(r=>r.vol),y:g.map(r=>r.si),
+   customdata:g.map(r=>[r.name,r.sharpe,r.aum??0]),hovertemplate:"<b>%{customdata[0]}</b><br>Return %{y:.1f}%, volatility %{x:.1f}%<br>Sharpe %{customdata[1]:.2f}, AUM ₹%{customdata[2]:,.0f} Cr<extra></extra>",
+   marker:{color:catCol(c),size:g.map(r=>8+Math.sqrt(r.aum||50)/(n?4:2.6)),symbol:g.map(r=>r.provisional?"circle-open":"circle"),line:{width:2,color:catCol(c)},opacity:.85}};});
+  $("mapnote").textContent=`Research snapshot from sifindia.com and SIFPrime, ${snap.kpis?"26 Nov 2026":""}: return since launch against SIFPrime volatility for ${snap.kpis.n} strategies. Bubble size is AUM; hollow bubbles have under 6 months of history.`;}
+ Plotly.react(el,traces,L,cfg);
+ el.removeAllListeners&&el.removeAllListeners("plotly_click");
+ el.on("plotly_click",ev=>{const p=ev.points&&ev.points[0];if(mapMode==="live"&&p&&p.customdata)showFund(p.customdata[0],true);});}
 
-function showFund(code){if(!py)return;selected=code;const r=live.find(x=>x.code===code);if(!r)return;
- const s=JSON.parse(py.globals.get("series_json")(code));const t=theme();
- $("seltitle").textContent=r.scheme;$("selnote").textContent=`${r.plan} · ${r.option} · ${s.dates.length} NAVs from ${r.from} to ${r.to} · ${pct(r.vs_issue)} vs ₹${inr(r.issue)} issue`;
- $("ddnote").textContent=r.mdd==null?"Needs at least two NAVs.":`Max drawdown ${pct(r.mdd)}, now ${pct(r.cur_dd)} below peak.`;
- const el1=$("navplot"),el2=$("ddplot");const mode=s.dates.length<3?"lines+markers":"lines";
- const L1=layout(t,el1);L1.shapes=[{type:"line",xref:"paper",x0:0,x1:1,y0:r.issue||10,y1:r.issue||10,line:{color:t.muted,dash:"dot",width:1}}];
- Plotly.react(el1,[{type:"scatter",mode,x:s.dates,y:s.nav,line:{color:resolve(colOf(r.category)),width:2},hovertemplate:"%{x}<br>₹%{y:.4f}<extra></extra>"}],L1,cfg);
- Plotly.react(el2,[{type:"scatter",mode,x:s.dates,y:s.dd,fill:"tozeroy",line:{color:t.red,width:1.5},hovertemplate:"%{x}<br>%{y:.2f}%<extra></extra>"}],layout(t,el2,"%"),cfg);
- drawLive();}
-
-function refresh(){live=JSON.parse(py.globals.get("summary_json")());drawKpis();drawLive();
- if(!selected&&live.length){const f=filtered();if(f.length)selected=f[0].code;}if(selected)showFund(selected);}
-
-function drawMap(){if(!snap)return;const el=$("map");const t=theme();const n=el.clientWidth<520;
- const tr=CATS.map((c,i)=>{const d=snap.rows.filter(r=>r.cat===c&&r.vol!=null);return{type:"scatter",mode:"markers",name:c,x:d.map(r=>r.vol),y:d.map(r=>r.si),text:d.map(r=>r.name),
-  customdata:d.map(r=>[r.sharpe,r.aum??0,r.days]),hovertemplate:"<b>%{text}</b><br>Return %{y:.2f}% · Vol %{x:.2f}%<br>Sharpe %{customdata[0]:.2f} · AUM ₹%{customdata[1]:,.0f} Cr · %{customdata[2]} days<extra></extra>",
-  marker:{color:t.cols[i],size:d.map(r=>8+Math.sqrt(r.aum||50)/(n?4:3)),symbol:d.map(r=>r.provisional?"circle-open":"circle"),line:{width:2,color:t.cols[i]},opacity:.85}};});
- const L=layout(t,el,"%");L.xaxis.ticksuffix="%";L.xaxis.title={text:"Annualised volatility"};L.yaxis.title={text:"Since-inception return"};
- L.showlegend=true;L.legend={orientation:"h",y:-0.2,x:0};L.margin.b=n?100:80;Plotly.react(el,tr,L,cfg);
- const k=snap.kpis;$("snapkpis").innerHTML=[[k.n,`strategies · ${k.n_mature} with 6M+ history`],[`₹${inr(k.aum)} Cr`,"AUM covered"],[pctRaw(k.med_si),"median since-inception return"],
-  [k.best_sharpe.toFixed(2),`best Sharpe (6M+): ${esc(k.best_name)}`],[pctRaw(k.worst_si),`weakest: ${esc(k.worst_name)}`]]
-  .map(([b,s])=>`<div class="kpi"><b>${esc(b)}</b><span>${s}</span></div>`).join("");}
+/* ---------- boot ---------- */
+function refresh(){live=JSON.parse(py.globals.get("summary_json")());sparks=JSON.parse(py.globals.get("sparks_json")());
+ for(const k in seriesCache)delete seriesCache[k];
+ drawCats();drawHero();drawList();
+ const want=decodeURIComponent(location.hash.slice(1));
+ if(!sel||!live.find(x=>x.code===sel)){const f=live.find(x=>x.code===want)||filtered()[0];sel=f?f.code:null;}
+ if(sel)showFund(sel);drawMap();}
 
 async function boot(){const t0=performance.now();
  try{const [src,csv,snapTxt,latest]=await Promise.all([fetch("py/sif_analytics.py").then(r=>r.text()),
-   fetch("data/nav_history.csv",{cache:"no-store"}).then(r=>r.ok?r.text():"date,code,scheme,plan,option,category,amc,nav\n"),
-   fetch("data/snapshot.json").then(r=>r.json()),fetch("data/latest.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)]);
-  if(latest)$("updated").textContent=`Last AMFI fetch: ${latest.fetched_at_utc} UTC · NAV date ${latest.nav_date} · ${latest.history_rows} history rows.`;
-  py=await loadPyodide();setStatus("Loading pandas…");await py.loadPackage(["numpy","pandas"]);
+   fetch("data/nav_history.csv",{cache:"no-cache"}).then(r=>r.ok?r.text():"date,code,scheme,plan,option,category,amc,nav\n"),
+   fetch("data/snapshot.json").then(r=>r.json()),fetch("data/latest.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null)]);
+  if(latest)$("updated").textContent=`Last AMFI fetch ${latest.fetched_at_utc.replace("T"," ").replace("Z"," UTC")}, ${latest.history_rows.toLocaleString("en-IN")} NAVs stored.`;
+  status("Loading Python");py=await loadPyodide();status("Loading pandas");await py.loadPackage(["numpy","pandas"]);
   py.FS.writeFile("sif_analytics.py",src);py.runPython("import sys; sys.path.insert(0, '.'); from sif_analytics import *");
-  py.globals.get("load_history_csv")(csv);refresh();
-  snap=JSON.parse(py.globals.get("analyze_snapshot")(JSON.stringify(snapTxt.rows),snapTxt.as_of));drawMap();
-  setStatus(`Python ${py.version} ready · ${((performance.now()-t0)/1000).toFixed(1)}s`,"ok");
- }catch(e){setStatus("Failed to start","err");$("kpis").innerHTML=`<div class="kpi"><span class="err">${esc(e.message||e)}. If you opened the file directly, run a local server instead (see README).</span></div>`;}}
+  status("Calculating");py.globals.get("load_history_csv")(csv);
+  snap=JSON.parse(py.globals.get("analyze_snapshot")(JSON.stringify(snapTxt.rows),snapTxt.as_of));
+  refresh();console.info(`SIF Monitor ready in ${((performance.now()-t0)/1000).toFixed(1)}s`);
+ }catch(e){status("Couldn't start","err");$("lede").innerHTML=`<span class="loss">${esc(e.message||e)}</span>. Open the page through a web server (see README), not as a file.`;}}
 
-$("catbtns").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;state.cat=b.dataset.c;catButtons();drawLive();});
-$("plan").addEventListener("change",e=>{state.plan=e.target.value;drawLive();});
-$("growth").addEventListener("change",e=>{state.growth=e.target.checked;drawLive();});
-$("q").addEventListener("input",e=>{state.q=e.target.value;drawLive();});
-$("sort").addEventListener("change",e=>{state.sort=e.target.value;drawLive();});
-$("live").addEventListener("click",e=>{const tr=e.target.closest("tr[data-code]");if(tr)showFund(tr.dataset.code);});
+/* ---------- events ---------- */
+$("cats").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.cat=b.dataset.c;drawCats();drawList();drawStrip();});
+$("q").addEventListener("input",e=>{S.q=e.target.value;drawList();drawStrip();});
+$("plan").addEventListener("change",e=>{S.plan=e.target.value;drawList();});
+$("opt").addEventListener("change",e=>{S.opt=e.target.value;drawList();});
+$("gradeF").addEventListener("change",e=>{S.grade=e.target.value;drawList();drawStrip();});
+$("tbl").tHead.addEventListener("click",e=>{const th=e.target.closest("th[data-k]");if(!th)return;const k=th.dataset.k;
+ if(S.sort===k)S.dir*=-1;else{S.sort=k;S.dir=k==="scheme"?1:-1;}drawList();});
+const tb=$("tbl").tBodies[0];
+tb.addEventListener("click",e=>{const tr=e.target.closest("tr[data-code]");if(tr)showFund(tr.dataset.code,true);});
+tb.addEventListener("keydown",e=>{const tr=e.target.closest("tr[data-code]");if(!tr)return;
+ if(e.key==="Enter"||e.key===" "){e.preventDefault();showFund(tr.dataset.code,true);}
+ else if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();const n=e.key==="ArrowDown"?tr.nextElementSibling:tr.previousElementSibling;if(n&&n.dataset.code){showFund(n.dataset.code);tb.querySelector(`tr[data-code="${CSS.escape(n.dataset.code)}"]`).focus();}}});
+const strip=$("strip");
+strip.addEventListener("mousemove",stripTip);strip.addEventListener("mouseleave",()=>$("tip").classList.remove("on"));
+strip.addEventListener("focusin",stripTip);strip.addEventListener("focusout",()=>$("tip").classList.remove("on"));
+strip.addEventListener("click",e=>{const g=e.target.closest(".dot");if(g)showFund(g.dataset.code,true);});
+strip.addEventListener("keydown",e=>{const g=e.target.closest(".dot");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();showFund(g.dataset.code,true);}});
+$("range").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.range=+b.dataset.r;
+ $("range").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawCharts();});
+$("cmp").addEventListener("change",e=>{if(e.target.id==="cmpsel"&&e.target.value){S.cmp.push(e.target.value);drawCmpSel();drawCharts();}});
+$("cmp").addEventListener("click",e=>{const b=e.target.closest("[data-rm]");if(!b)return;S.cmp=S.cmp.filter(c=>c!==b.dataset.rm);drawCmpSel();drawCharts();});
+$("mapsrc").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;mapMode=b.dataset.m;
+ $("mapsrc").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawMap();});
 $("files").addEventListener("change",async()=>{const fs=[...$("files").files];if(!fs.length)return;
  if(!py){$("upmsg").textContent="Python is still loading. Try again in a few seconds.";return;}
  try{const text=(await Promise.all(fs.map(f=>f.text()))).join("\n");const r=JSON.parse(py.globals.get("add_upload")(text));
-  $("upmsg").textContent=`Parsed ${r.parsed} rows from ${fs.length} file(s); ${r.added} new rows merged.`;refresh();}
- catch(e){$("upmsg").innerHTML=`<span class="err">${esc(String(e.message||e).split("\n").filter(Boolean).pop())}</span>`;}});
+  $("upmsg").textContent=`Read ${r.parsed} NAVs from ${fs.length} file${fs.length>1?"s":""} and added ${r.added} new ones.`;refresh();}
+ catch(e){$("upmsg").innerHTML=`<span class="loss">${esc(String(e.message||e).split("\n").filter(Boolean).pop())}</span>`;}});
 $("dl").addEventListener("click",()=>{if(!py)return;const blob=new Blob([py.globals.get("history_csv")()],{type:"text/csv"});
  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="nav_history.csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);});
-const redraw=()=>{try{drawMap();if(selected)showFund(selected);}catch(e){}};
+$("theme").addEventListener("click",()=>{const dark=document.documentElement.dataset.theme?document.documentElement.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
+ document.documentElement.dataset.theme=dark?"light":"dark";try{localStorage.setItem("sif-theme",document.documentElement.dataset.theme);}catch(e){}});
+try{const t=localStorage.getItem("sif-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}
+const redraw=()=>{if(!live.length)return;drawStrip();drawCharts();drawMap();};
 new MutationObserver(redraw).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
 try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",redraw);}catch(e){}
-catButtons();
-if(window.loadPyodide)boot();else setStatus("Python runtime blocked","err");
+let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{if(live.length){drawStrip();drawMap();}},150);});
+addEventListener("hashchange",()=>{const c=decodeURIComponent(location.hash.slice(1));if(py&&c&&c!==sel)showFund(c);});
+if(window.loadPyodide)boot();else status("Python runtime blocked","err");
 }
 </script>
 </body>

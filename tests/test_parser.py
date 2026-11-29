@@ -90,7 +90,31 @@ def test_parse_api():
     assert sa.parse_amfi_api({"message": "no data"}).empty
 
 
+def test_opus_grade():
+    import numpy as np
+    import pandas as pd
+    dates = pd.bdate_range("2026-01-01", periods=220)
+    rows = []
+    for i, (code, drift, noise) in enumerate([("S1", 6e-4, 2e-3), ("S2", 3e-4, 4e-3), ("S3", -2e-4, 6e-3), ("S4", 4e-4, 3e-3)]):
+        rng = np.random.default_rng(i)
+        nav = 10 * np.cumprod(1 + drift + rng.normal(0, noise, len(dates)))
+        rows += [{"date": d.strftime("%Y-%m-%d"), "code": code, "scheme": code, "plan": "Direct Plan", "option": "Growth",
+                  "category": "Hybrid Long-Short", "amc": "X", "nav": float(v)} for d, v in zip(dates, nav)]
+    rows += [{"date": d.strftime("%Y-%m-%d"), "code": "NEW", "scheme": "NEW", "plan": "Direct Plan", "option": "Growth",
+              "category": "Hybrid Long-Short", "amc": "X", "nav": 10 + i / 100} for i, d in enumerate(dates[-20:])]
+    sa.STATE["hist"] = pd.DataFrame(rows)
+    g = {r["code"]: r for r in json.loads(sa.summary_json())}
+    assert g["NEW"]["grade"] == "New" and g["NEW"]["grade_score"] is None
+    assert g["S1"]["grade_score"] > g["S3"]["grade_score"]
+    assert g["S3"]["grade"] in ("C", "D") and g["S1"]["grade"] in ("A+", "A")
+    assert set(g["S1"]["grade_parts"]) == {"sharpe", "mdd", "pos_months", "ann_ret"}
+    assert g["S1"]["grade_provisional"] is False
+    assert g["S1"]["r_1m"] is not None and g["S1"]["r_1y"] is None
+    assert len(json.loads(sa.sparks_json())["S1"]) == 90
+
+
 if __name__ == "__main__":
+    test_opus_grade()
     test_parse_api()
     test_categories()
     test_issue_price_1000()

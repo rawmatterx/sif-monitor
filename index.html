@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIF Monitor</title>
+<meta name="description" content="Live NAVs, returns, volatility, Sharpe and drawdowns for every Specialised Investment Fund (SIF) in India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a trading-desk monitor - terse, numeric, calm until something is red.
+   IDEA: a control-room readout panel for India's SIF universe.
+   PICTURE: live NAV/drawdown readout for the selected fund; risk-return bubble map below.
+   COLOUR and TYPE: steel panel, black ink, alarm red accent; Inter Tight + Inter.
+   LAYOUT: title + KPI strip, live table + chart, research snapshot, upload, footer. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#d5dbe0,#16191c);--panel:light-dark(#ffffff,#1f2327);--ink:light-dark(#0d0f11,#eef1f3);
+ --muted:light-dark(#4e5862,#9aa4ad);--line:light-dark(#b9c2ca,#30363c);--red:#e8251a;--pos:light-dark(#0f7a4f,#43c48a);
+ --c0:#2563c9;--c1:#e8251a;--c2:#7a3fb0;--c3:#0f8a6a;--c4:#c27c0e;--c5:#5b6770}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Inter Tight",Inter,sans-serif;margin:0;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(30px,4.4vw,48px);font-weight:700}h2{font-size:clamp(22px,2.6vw,28px);font-weight:600;margin-bottom:10px}
+.band{padding:clamp(22px,3.5vw,44px) max(5vw,16px)}.band+.band{padding-top:0}.wrap{max-width:1240px;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+.sub{color:var(--muted);margin:8px 0 0;max-width:72ch}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:var(--panel);border:1px solid var(--line);font-size:14px;white-space:nowrap}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--c4)}.dot.ok{background:var(--pos)}.dot.err{background:var(--red)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:18px}
+.kpi{background:var(--panel);padding:14px 16px}.kpi b{display:block;font:600 clamp(21px,2.4vw,28px)/1.1 "Inter Tight",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpi span{font-size:13px;color:var(--muted)}
+.panel{background:var(--panel);border:1px solid var(--line);padding:16px}
+.fig{position:relative;min-height:320px}.fig>div{position:absolute;inset:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:16px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+button,select,input[type=file],input[type=search]{font:inherit;font-size:16px;min-height:44px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:8px 14px;border-radius:6px}
+button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+label.tog{display:inline-flex;gap:8px;align-items:center;font-size:15px;min-height:44px}label.tog input{width:20px;height:20px;accent-color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-weight:600;color:var(--muted);font-size:13px;position:sticky;top:0;background:var(--panel);z-index:1}
+th:nth-child(-n+2),td:nth-child(-n+2){text-align:left}
+tbody tr{cursor:pointer}tbody tr:hover,tbody tr.sel{background:color-mix(in srgb,var(--c0) 12%,transparent)}
+td.neg{color:var(--red)}td.pos{color:var(--pos)}.muted{color:var(--muted);font-size:12px}
+.tag{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.scroll{overflow:auto;max-height:560px}
+.note{font-size:13px;color:var(--muted)}.err{color:var(--red)}
+.empty{padding:28px;text-align:center;color:var(--muted)}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+a{color:inherit}
+@media(max-width:600px){.fig{min-height:280px}}
+</style>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+</head>
+<body>
+<section class="band"><div class="wrap">
+ <div class="top">
+  <div><h1>SIF Monitor: live NAVs for India's Specialised Investment Funds</h1>
+   <p class="sub">NAVs are pulled from AMFI every evening by a GitHub Action. Returns, volatility, Sharpe and drawdowns are calculated in Python (pandas) in your browser.</p></div>
+  <span class="chip" id="pystatus"><i class="dot"></i><span>Starting Python…</span></span>
+ </div>
+ <div class="kpis" id="kpis"><div class="kpi"><b>…</b><span>Loading NAV history</span></div></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <div class="grid2">
+  <div class="panel"><h2 id="seltitle">Select a fund</h2><p class="note" id="selnote">Click any row in the table below.</p>
+   <div class="fig"><div id="navplot"></div></div></div>
+  <div class="panel"><h2>Drawdown from peak</h2><p class="note" id="ddnote">How far the NAV is below its running high.</p>
+   <div class="fig"><div id="ddplot"></div></div></div>
+ </div>
+ <div class="ctrl" id="catbtns" role="group" aria-label="Category filter"></div>
+ <div class="ctrl">
+  <select id="plan" aria-label="Plan"><option value="Direct">Direct plans</option><option value="Regular">Regular plans</option><option value="">All plans</option></select>
+  <label class="tog"><input type="checkbox" id="growth" checked> Growth options only</label>
+  <input type="search" id="q" placeholder="Search fund or AMC" aria-label="Search fund or AMC">
+  <select id="sort" aria-label="Sort by"><option value="vs_issue">Sort: vs issue price</option><option value="chg_1d">Sort: 1-day change</option>
+   <option value="ret">Sort: tracked return</option><option value="sharpe">Sort: Sharpe</option><option value="mdd">Sort: max drawdown (smallest first)</option><option value="scheme">Sort: name</option></select>
+ </div>
+ <div class="panel scroll"><table id="live"><thead><tr>
+  <th>Fund</th><th>Plan / option</th><th>NAV ₹</th><th>NAV date</th><th>1D</th><th>vs issue</th><th>Tracked return</th><th>Vol</th><th>Sharpe</th><th>Max DD</th><th>Days tracked</th>
+ </tr></thead><tbody><tr><td colspan="11" class="empty">Loading…</td></tr></tbody></table></div>
+ <p class="note">"vs issue" is the return since launch at the NFO price (₹10 for most SIFs, ₹1,000 for a few). "Tracked return", volatility, Sharpe (risk-free rate 5.33%) and drawdown cover only the days in this app's history. Volatility and Sharpe need at least 20 daily NAVs.</p>
+</div></section>
+
+<section class="band"><div class="wrap panel">
+ <h2>Backfill history</h2>
+ <p class="sub" style="margin-top:0">Upload NAV history text files from <a href="https://www.amfiindia.com/sif/latest-nav/nav-history">AMFI's SIF NAV history page</a> (up to 90 days per download) or any CSV with date and NAV columns. They merge with the history above in your browser only. To keep them, download the merged CSV and commit it as <code>data/nav_history.csv</code>.</p>
+ <div class="ctrl"><input type="file" id="files" multiple accept=".txt,.csv,text/plain" aria-label="NAV files">
+  <button type="button" id="dl">Download merged CSV</button></div>
+ <p class="note" id="upmsg"></p>
+</div></section>
+
+<section class="band"><div class="wrap panel">
+ <h2>Research snapshot: risk vs return (26 Nov 2026)</h2>
+ <p class="note" style="margin:0 0 8px">Full-history returns (Direct plans) and SIFPrime volatility and Sharpe for 38 strategies. Bubble size is AUM. Hollow bubbles have under 6 months of history.</p>
+ <div class="fig" style="min-height:420px"><div id="map"></div></div>
+ <div class="kpis" id="snapkpis"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <p class="note">Data: AMFI SIF NAV files (portal.amfiindia.com). Snapshot returns from sifindia.com, volatility and Sharpe from SIFPrime. SIF minimum investment is ₹10 lakh per AMC. This is a monitoring tool, not investment advice. Check each fund's ISID for liquidity and redemption terms.</p>
+ <p class="note" id="updated"></p>
+</div></section>
+
+<script>
+{
+const CATS=["Hybrid Long-Short","Equity Long-Short","Equity Ex-Top 100","Active Asset Allocator","Sector Rotation"];
+const COL=["var(--c0)","var(--c1)","var(--c2)","var(--c3)","var(--c4)"];
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pct=(v,d=2)=>v==null?"–":(v>0?"+":"")+(v*100).toFixed(d)+"%";
+const pctRaw=(v,d=2)=>v==null?"–":(v>0?"+":"")+v.toFixed(d)+"%";
+const cls=v=>v==null?"":v<0?"neg":v>0?"pos":"";
+const colOf=c=>{const i=CATS.indexOf(c);return i<0?"var(--c5)":COL[i];};
+const inr=v=>v==null?"–":Math.round(v).toLocaleString("en-IN");
+let py=null,live=[],snap=null,selected=null;
+const state={cat:"All",plan:"Direct",growth:true,q:"",sort:"vs_issue"};
+
+function resolve(p){const s=document.createElement("span");s.style.color=p;document.body.appendChild(s);const c=getComputedStyle(s).color;s.remove();return c;}
+function theme(){return{ink:resolve("var(--ink)"),muted:resolve("var(--muted)"),line:resolve("var(--line)"),red:resolve("var(--red)"),cols:COL.map(resolve)};}
+function layout(t,el,ysuf){const n=el.clientWidth<480;return{paper_bgcolor:"rgba(0,0,0,0)",plot_bgcolor:"rgba(0,0,0,0)",
+ font:{family:"Inter, sans-serif",color:t.ink,size:n?11:13},margin:{l:54,r:12,t:10,b:40},
+ xaxis:{gridcolor:t.line,zerolinecolor:t.muted},yaxis:{gridcolor:t.line,zerolinecolor:t.muted,ticksuffix:ysuf||""},showlegend:false};}
+const cfg={displayModeBar:false,responsive:true};
+function setStatus(txt,c){$("pystatus").innerHTML=`<i class="dot ${c||""}"></i><span>${esc(txt)}</span>`;}
+
+function catButtons(){$("catbtns").innerHTML=["All",...CATS].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===state.cat}">${c==="All"?"All categories":`<span class="tag" style="background:${colOf(c)}"></span>${esc(c)}`}</button>`).join("");}
+
+function filtered(){const q=state.q.toLowerCase();let d=live.filter(r=>(state.cat==="All"||r.category===state.cat)
+ &&(!state.plan||String(r.plan).includes(state.plan))&&(!state.growth||/growth/i.test(r.option))
+ &&(!q||(r.scheme+" "+r.amc).toLowerCase().includes(q)));
+ const k=state.sort;d.sort((a,b)=>{if(k==="scheme")return a.scheme.localeCompare(b.scheme);
+  const x=a[k],y=b[k];if(x==null)return 1;if(y==null)return -1;return y-x;});return d;}
+
+function drawKpis(){const d=live.filter(r=>/direct/i.test(r.plan)&&/growth/i.test(r.option));
+ if(!d.length){$("kpis").innerHTML='<div class="kpi"><b>No NAVs yet</b><span>Run the "Update SIF NAVs" workflow once, or upload AMFI files below.</span></div>';return;}
+ const last=d.map(r=>r.nav_date).sort().pop();const up=d.filter(r=>r.vs_issue>0).length;
+ const best=d.slice().sort((a,b)=>b.vs_issue-a.vs_issue)[0];const worst=d.slice().sort((a,b)=>a.vs_issue-b.vs_issue)[0];
+ const today=d.filter(r=>r.nav_date===last&&r.chg_1d!=null);const avg=today.length?today.reduce((s,r)=>s+r.chg_1d,0)/today.length:null;
+ $("kpis").innerHTML=[[last,"latest NAV date"],[d.length,"Direct growth options tracked"],[`${up} of ${d.length}`,"above issue price"],
+  [pct(avg),"average 1-day move"],[pct(best.vs_issue,1),`best vs issue: ${esc(best.scheme)}`],[pct(worst.vs_issue,1),`weakest: ${esc(worst.scheme)}`]]
+  .map(([b,s])=>`<div class="kpi"><b>${esc(b)}</b><span>${s}</span></div>`).join("");}
+
+function drawLive(){const d=filtered();const tb=$("live").tBodies[0];
+ if(!live.length){tb.innerHTML='<tr><td colspan="11" class="empty">No NAV history yet. The GitHub Action fills it every evening, or upload AMFI files below.</td></tr>';return;}
+ tb.innerHTML=d.map(r=>`<tr data-code="${esc(r.code)}" class="${r.code===selected?"sel":""}"><td><span class="tag" style="background:${colOf(r.category)}"></span>${esc(r.scheme)}<br><span class="muted">${esc(r.amc)}${r.category?" · "+esc(r.category):""}</span></td>
+  <td>${esc(String(r.plan).replace(" Plan",""))} · ${esc(r.option)}</td><td>${r.nav.toFixed(4)}</td><td>${esc(r.nav_date)}</td>
+  <td class="${cls(r.chg_1d)}">${pct(r.chg_1d)}</td><td class="${cls(r.vs_issue)}">${pct(r.vs_issue)}</td><td class="${cls(r.ret)}">${pct(r.ret)}</td>
+  <td>${r.vol==null?"–":(r.vol*100).toFixed(2)+"%"}</td><td class="${cls(r.sharpe)}">${r.sharpe==null?"–":r.sharpe.toFixed(2)}</td>
+  <td class="${r.mdd<0?"neg":""}">${pct(r.mdd)}</td><td>${r.days}</td></tr>`).join("")||'<tr><td colspan="11" class="empty">No funds match these filters.</td></tr>';}
+
+function showFund(code){if(!py)return;selected=code;const r=live.find(x=>x.code===code);if(!r)return;
+ const s=JSON.parse(py.globals.get("series_json")(code));const t=theme();
+ $("seltitle").textContent=r.scheme;$("selnote").textContent=`${r.plan} · ${r.option} · ${s.dates.length} NAVs from ${r.from} to ${r.to} · ${pct(r.vs_issue)} vs ₹${inr(r.issue)} issue`;
+ $("ddnote").textContent=r.mdd==null?"Needs at least two NAVs.":`Max drawdown ${pct(r.mdd)}, now ${pct(r.cur_dd)} below peak.`;
+ const el1=$("navplot"),el2=$("ddplot");const mode=s.dates.length<3?"lines+markers":"lines";
+ const L1=layout(t,el1);L1.shapes=[{type:"line",xref:"paper",x0:0,x1:1,y0:r.issue||10,y1:r.issue||10,line:{color:t.muted,dash:"dot",width:1}}];
+ Plotly.react(el1,[{type:"scatter",mode,x:s.dates,y:s.nav,line:{color:resolve(colOf(r.category)),width:2},hovertemplate:"%{x}<br>₹%{y:.4f}<extra></extra>"}],L1,cfg);
+ Plotly.react(el2,[{type:"scatter",mode,x:s.dates,y:s.dd,fill:"tozeroy",line:{color:t.red,width:1.5},hovertemplate:"%{x}<br>%{y:.2f}%<extra></extra>"}],layout(t,el2,"%"),cfg);
+ drawLive();}
+
+function refresh(){live=JSON.parse(py.globals.get("summary_json")());drawKpis();drawLive();
+ if(!selected&&live.length){const f=filtered();if(f.length)selected=f[0].code;}if(selected)showFund(selected);}
+
+function drawMap(){if(!snap)return;const el=$("map");const t=theme();const n=el.clientWidth<520;
+ const tr=CATS.map((c,i)=>{const d=snap.rows.filter(r=>r.cat===c&&r.vol!=null);return{type:"scatter",mode:"markers",name:c,x:d.map(r=>r.vol),y:d.map(r=>r.si),text:d.map(r=>r.name),
+  customdata:d.map(r=>[r.sharpe,r.aum??0,r.days]),hovertemplate:"<b>%{text}</b><br>Return %{y:.2f}% · Vol %{x:.2f}%<br>Sharpe %{customdata[0]:.2f} · AUM ₹%{customdata[1]:,.0f} Cr · %{customdata[2]} days<extra></extra>",
+  marker:{color:t.cols[i],size:d.map(r=>8+Math.sqrt(r.aum||50)/(n?4:3)),symbol:d.map(r=>r.provisional?"circle-open":"circle"),line:{width:2,color:t.cols[i]},opacity:.85}};});
+ const L=layout(t,el,"%");L.xaxis.ticksuffix="%";L.xaxis.title={text:"Annualised volatility"};L.yaxis.title={text:"Since-inception return"};
+ L.showlegend=true;L.legend={orientation:"h",y:-0.2,x:0};L.margin.b=n?100:80;Plotly.react(el,tr,L,cfg);
+ const k=snap.kpis;$("snapkpis").innerHTML=[[k.n,`strategies · ${k.n_mature} with 6M+ history`],[`₹${inr(k.aum)} Cr`,"AUM covered"],[pctRaw(k.med_si),"median since-inception return"],
+  [k.best_sharpe.toFixed(2),`best Sharpe (6M+): ${esc(k.best_name)}`],[pctRaw(k.worst_si),`weakest: ${esc(k.worst_name)}`]]
+  .map(([b,s])=>`<div class="kpi"><b>${esc(b)}</b><span>${s}</span></div>`).join("");}
+
+async function boot(){const t0=performance.now();
+ try{const [src,csv,snapTxt,latest]=await Promise.all([fetch("py/sif_analytics.py").then(r=>r.text()),
+   fetch("data/nav_history.csv",{cache:"no-store"}).then(r=>r.ok?r.text():"date,code,scheme,plan,option,category,amc,nav\n"),
+   fetch("data/snapshot.json").then(r=>r.json()),fetch("data/latest.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)]);
+  if(latest)$("updated").textContent=`Last AMFI fetch: ${latest.fetched_at_utc} UTC · NAV date ${latest.nav_date} · ${latest.history_rows} history rows.`;
+  py=await loadPyodide();setStatus("Loading pandas…");await py.loadPackage(["numpy","pandas"]);
+  py.FS.writeFile("sif_analytics.py",src);py.runPython("import sys; sys.path.insert(0, '.'); from sif_analytics import *");
+  py.globals.get("load_history_csv")(csv);refresh();
+  snap=JSON.parse(py.globals.get("analyze_snapshot")(JSON.stringify(snapTxt.rows),snapTxt.as_of));drawMap();
+  setStatus(`Python ${py.version} ready · ${((performance.now()-t0)/1000).toFixed(1)}s`,"ok");
+ }catch(e){setStatus("Failed to start","err");$("kpis").innerHTML=`<div class="kpi"><span class="err">${esc(e.message||e)}. If you opened the file directly, run a local server instead (see README).</span></div>`;}}
+
+$("catbtns").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;state.cat=b.dataset.c;catButtons();drawLive();});
+$("plan").addEventListener("change",e=>{state.plan=e.target.value;drawLive();});
+$("growth").addEventListener("change",e=>{state.growth=e.target.checked;drawLive();});
+$("q").addEventListener("input",e=>{state.q=e.target.value;drawLive();});
+$("sort").addEventListener("change",e=>{state.sort=e.target.value;drawLive();});
+$("live").addEventListener("click",e=>{const tr=e.target.closest("tr[data-code]");if(tr)showFund(tr.dataset.code);});
+$("files").addEventListener("change",async()=>{const fs=[...$("files").files];if(!fs.length)return;
+ if(!py){$("upmsg").textContent="Python is still loading. Try again in a few seconds.";return;}
+ try{const text=(await Promise.all(fs.map(f=>f.text()))).join("\n");const r=JSON.parse(py.globals.get("add_upload")(text));
+  $("upmsg").textContent=`Parsed ${r.parsed} rows from ${fs.length} file(s); ${r.added} new rows merged.`;refresh();}
+ catch(e){$("upmsg").innerHTML=`<span class="err">${esc(String(e.message||e).split("\n").filter(Boolean).pop())}</span>`;}});
+$("dl").addEventListener("click",()=>{if(!py)return;const blob=new Blob([py.globals.get("history_csv")()],{type:"text/csv"});
+ const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="nav_history.csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);});
+const redraw=()=>{try{drawMap();if(selected)showFund(selected);}catch(e){}};
+new MutationObserver(redraw).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",redraw);}catch(e){}
+catButtons();
+if(window.loadPyodide)boot();else setStatus("Python runtime blocked","err");
+}
+</script>
+</body>
+</html>

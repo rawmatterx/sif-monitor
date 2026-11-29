@@ -1,0 +1,78 @@
+"""Run with:  python tests/test_parser.py   (or pytest)"""
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "py"))
+import sif_analytics as sa  # noqa: E402
+
+SAMPLE = """Scheme Code;ISIN Div Payout/ ISIN Growth;ISIN Div Reinvestment;Scheme Name;Plan;Option;Net Asset Value;Date
+
+Open Ended Schemes(Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund)
+
+Altiva SIF
+
+SIF-120;INF754K30094;-;Altiva Equity Ex- Top 100 Long - Short Fund;Direct Plan;Growth;10.7987;27-Nov-2026
+SIF-121;INF754K30102;INF754K30110;Altiva Equity Ex- Top 100 Long - Short Fund;Direct Plan;IDCW;10.7989;27-Nov-2026
+
+Apex SIF
+
+SIF-155;INF209K30073;-;Apex Equity Ex-Top 100 Long-short Fund;Direct Plan;GROWTH;10.19;27-Nov-2026
+SIF-156;INF209K30081;-;Apex Equity Ex-Top 100 Long-short Fund;Regular Plan;GROWTH;N.A.;27-Nov-2026
+"""
+
+
+def test_parse_latest():
+    df = sa.parse_amfi(SAMPLE)
+    assert len(df) == 3, df
+    r = df.iloc[0]
+    assert r.code == "SIF-120" and r.plan == "Direct Plan" and r.option == "Growth"
+    assert r.category == "Equity Ex-Top 100" and r.amc == "Altiva SIF"
+    assert r.nav == 10.7987 and r.date == "2026-11-27"
+    assert df.iloc[2].option == "Growth" and df.iloc[2].amc == "Apex SIF"
+
+
+def test_history_and_metrics():
+    a = sa.parse_amfi(SAMPLE)
+    b = sa.parse_amfi(SAMPLE.replace("27-Nov-2026", "28-Nov-2026").replace("10.7987", "10.9"))
+    hist = sa.merge_history(a, b)
+    assert len(hist) == 6
+    sa.STATE["hist"] = hist
+    summ = {s["code"]: s for s in json.loads(sa.summary_json())}
+    s = summ["SIF-120"]
+    assert abs(s["chg_1d"] - (10.9 / 10.7987 - 1)) < 1e-9
+    assert abs(s["vs_issue"] - 0.09) < 1e-9
+    assert s["vol"] is None  # not enough observations yet
+    ser = json.loads(sa.series_json("SIF-120"))
+    assert ser["nav"] == [10.7987, 10.9]
+
+
+def test_simple_csv_upload():
+    sa.STATE["hist"] = sa.pd.DataFrame(columns=sa.COLUMNS)
+    out = json.loads(sa.add_upload("date,nav\n2026-01-01,10\n2026-01-02,10.2\n2026-01-05,9.9"))
+    assert out["parsed"] == 3
+
+
+def test_categories():
+    c = sa.category_from_section
+    assert c("Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund)") == "Active Asset Allocator"
+    assert c("Interval Fund Schemes(Hybrid Investment Strategies - Hybrid Long-Short Fund)") == "Hybrid Long-Short"
+    assert c("Open Ended Schemes(Equity Oriented Investment Strategies - Sector Rotation Long-Short Fund)") == "Sector Rotation"
+    assert c("Open Ended Schemes(Equity Oriented Investment Strategies - Equity Long-Short Fund)") == "Equity Long-Short"
+
+
+def test_issue_price_1000():
+    assert sa.issue_price(10.79) == 10.0
+    assert sa.issue_price(934.85) == 1000.0
+    sa.STATE["hist"] = sa.parse_amfi(SAMPLE.replace("10.7987", "934.8457"))
+    s = {r["code"]: r for r in json.loads(sa.summary_json())}["SIF-120"]
+    assert s["issue"] == 1000.0 and abs(s["vs_issue"] - (0.9348457 - 1)) < 1e-9
+
+
+if __name__ == "__main__":
+    test_categories()
+    test_issue_price_1000()
+    test_parse_latest()
+    test_history_and_metrics()
+    test_simple_csv_upload()
+    print("all tests passed")

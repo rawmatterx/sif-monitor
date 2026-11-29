@@ -1,0 +1,28 @@
+name: Update SIF NAVs
+
+on:
+  schedule:
+    # 18:07 UTC = 23:37 IST, Mon-Sat (AMFI publishes NAVs by 11 pm IST)
+    - cron: "7 18 * * 1-6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/fetch_nav.py
+      - name: Commit new NAVs
+        run: |
+          git config user.name "sif-monitor-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "NAV update $(date -u +%Y-%m-%d)"
+          git push

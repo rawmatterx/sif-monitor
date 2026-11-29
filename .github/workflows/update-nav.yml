@@ -19,6 +19,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python scripts/fetch_nav.py
+      # fill any days the nightly run missed (AMFI late uploads, failed runs, holidays)
+      - run: python scripts/scrape_amfi.py --days 10
       - name: Commit new NAVs
         run: |
           git config user.name "sif-monitor-bot"

@@ -14,6 +14,7 @@ A web app that tracks every **Specialised Investment Fund (SIF)** in India: live
 index.html                  the web app (Plotly charts + Pyodide)
 py/sif_analytics.py         parsing + metrics (shared by the app and the fetch script)
 scripts/fetch_nav.py        downloads https://portal.amfiindia.com/spages/SIF_NAVAll.txt
+scripts/scrape_amfi.py      scrapes past NAVs from AMFI's NAV-history API, one date at a time
 data/nav_history.csv        accumulated daily NAVs (date, code, scheme, plan, option, category, amc, nav)
 data/latest.json            info about the last fetch
 data/snapshot.json          research snapshot (26 Nov 2026): returns, AUM, volatility, Sharpe
@@ -28,6 +29,7 @@ git clone https://github.com/rawmatterx/sif-monitor.git
 cd sif-monitor
 pip install -r requirements.txt
 python scripts/fetch_nav.py        # pulls today's SIF NAVs into data/
+python scripts/scrape_amfi.py      # optional: backfill/repair all history since Oct 2025
 python -m http.server 8000         # then open http://localhost:8000
 ```
 
@@ -49,7 +51,17 @@ python tests/test_parser.py
 
 - **Now:** go to **Actions → Update SIF NAVs → Run workflow**. It fetches today's NAVs and commits them.
 - **Every evening:** the workflow runs on its own from Monday to Saturday.
-- **Older history:** download NAV-history files from AMFI's SIF NAV history page (90 days per file), upload them on the page, click **Download merged CSV**, and commit it as `data/nav_history.csv`.
+- **Gaps:** the workflow also runs `scrape_amfi.py --days 10`, so days a run missed are filled in the next evening.
+- **Older history:** the repo already holds every NAV since the first SIFs launched (Oct 2025). To rebuild or repair it, run the scraper:
+
+```bash
+python scripts/scrape_amfi.py                                  # everything since 1 Oct 2025, skips stored dates
+python scripts/scrape_amfi.py --start 2026-06-01 --end 2026-06-30
+python scripts/scrape_amfi.py --days 5 --force                 # re-download recent dates
+```
+
+  It calls `https://www.amfiindia.com/api/sif-nav-history?query_type=all_for_date&from_date=YYYY-MM-DD` (the API behind AMFI's NAV-history page), which returns every SIF's NAV for that date. Weekends and holidays return nothing and are skipped. A full backfill makes about 300 requests and takes about 3 minutes.
+- **Manual upload:** you can still upload AMFI NAV-history files or a `date,nav` CSV on the page and click **Download merged CSV**.
 
 ## How the metrics are calculated
 

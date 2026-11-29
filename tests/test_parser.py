@@ -69,7 +69,29 @@ def test_issue_price_1000():
     assert s["issue"] == 1000.0 and abs(s["vs_issue"] - (0.9348457 - 1)) < 1e-9
 
 
+API_SAMPLE = {"data": [{"mfName": "Altiva SIF", "schemes": [{
+    "schemeName": "Altiva Equity Ex- Top 100 Long - Short Fund", "navs": [
+        {"SD_ID": "SIF-120", "hNAV_Amt": "10.7544", "hNAV_Date": "2026-11-20T00:00:00.000Z",
+         "Plan": "Direct Plan", "Option": "Growth"},
+        {"SD_ID": "SIF-122", "hNAV_Amt": "N.A.", "hNAV_Date": "2026-11-20T00:00:00.000Z",
+         "Plan": "Regular Plan", "Option": "Growth Option"}]}]},
+    {"mfName": "qsif SIF", "schemes": [{"schemeName": "qsif Active Asset Allocator Long-Short Fund", "navs": [
+        {"SD_ID": "SIF-50", "hNAV_Amt": "12.5", "hNAV_Date": "2026-11-20T00:00:00.000Z",
+         "Plan": "Direct Plan", "Option": "Growth Option"}]}]}]}
+
+
+def test_parse_api():
+    df = sa.parse_amfi_api(API_SAMPLE, {"SIF-50": "Active Asset Allocator"})
+    assert len(df) == 2, df
+    r = df.iloc[0]
+    assert (r.date, r.code, r.nav, r.amc, r.option) == ("2026-11-20", "SIF-120", 10.7544, "Altiva SIF", "Growth")
+    assert r.category == "Equity Ex-Top 100"
+    assert df.iloc[1].category == "Active Asset Allocator" and df.iloc[1].option == "GROWTH OPTION"
+    assert sa.parse_amfi_api({"message": "no data"}).empty
+
+
 if __name__ == "__main__":
+    test_parse_api()
     test_categories()
     test_issue_price_1000()
     test_parse_latest()

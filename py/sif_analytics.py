@@ -52,12 +52,18 @@ def category_from_section(line):
     # Allocator Long-Short Fund" is an Asset Allocator, not a Hybrid Long-Short.
     if " - " in low:
         low = low.split(" - ", 1)[1]
-    if "ex-top" in low or "ex top" in low:
+    return category_from_name(low)
+
+
+def category_from_name(name):
+    """Guess the SIF strategy from a scheme or section name ('Altiva Equity Ex- Top 100 ...')."""
+    low = str(name).lower()
+    if re.search(r"ex-?\s*top", low):
         return "Equity Ex-Top 100"
-    if "hybrid" in low:
-        return "Hybrid Long-Short"
     if "asset allocator" in low:
         return "Active Asset Allocator"
+    if "hybrid" in low:
+        return "Hybrid Long-Short"
     if "sector rotation" in low:
         return "Sector Rotation"
     if "sectoral debt" in low:
@@ -156,8 +162,36 @@ def parse_amfi(text):
     if df.empty:
         return df
     df["date"] = pd.to_datetime(df["date"]).dt.strftime("%Y-%m-%d")
-    df["option"] = df["option"].map(lambda o: "Growth" if str(o).lower() == "growth" else str(o).upper())
+    df["option"] = df["option"].map(normalize_option)
     return df
+
+
+def normalize_option(o):
+    return "Growth" if str(o).lower() == "growth" else str(o).upper()
+
+
+def parse_amfi_api(payload, categories=None):
+    """Parse AMFI's SIF NAV-history JSON (www.amfiindia.com/api/sif-nav-history,
+    query_type=all_for_date) into the same tidy DataFrame as parse_amfi.
+
+    The API has no strategy field, so `categories` (scheme code -> category, e.g. from
+    existing history) is used first and the scheme name is the fallback."""
+    categories = categories or {}
+    rows = []
+    for amc in payload.get("data") or []:
+        for scheme in amc.get("schemes") or []:
+            for n in scheme.get("navs") or []:
+                nav = to_float(n.get("hNAV_Amt"))
+                d = str(n.get("hNAV_Date") or "")[:10]
+                code = n.get("SD_ID")
+                if not code or nav is None or nav <= 0 or not parse_date(d):
+                    continue
+                name = scheme.get("schemeName") or n.get("NAV_Name") or code
+                rows.append({"date": d, "code": code, "scheme": name,
+                             "plan": n.get("Plan") or "", "option": normalize_option(n.get("Option") or ""),
+                             "category": categories.get(code) or category_from_name(name) or "",
+                             "amc": amc.get("mfName") or "", "nav": nav})
+    return pd.DataFrame(rows, columns=COLUMNS)
 
 
 def merge_history(old, new):

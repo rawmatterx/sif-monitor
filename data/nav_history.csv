@@ -287,6 +287,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-1,qsif Equity Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,qsif SIF,11.3022
 2026-12-09,SIF-1,qsif Equity Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,qsif SIF,11.3167
 2026-12-10,SIF-1,qsif Equity Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,qsif SIF,11.2131
+2026-12-11,SIF-1,qsif Equity Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,qsif SIF,11.2435
 2025-10-24,SIF-10,Altiva Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.0102
 2025-10-27,SIF-10,Altiva Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.0142
 2025-10-28,SIF-10,Altiva Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.0156
@@ -565,6 +566,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-10,Altiva Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.641
 2026-12-09,SIF-10,Altiva Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.6406
 2026-12-10,SIF-10,Altiva Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.6374
+2026-12-11,SIF-10,Altiva Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.6382
 2026-08-18,SIF-100,Titanium Equity Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,9.9954
 2026-08-19,SIF-100,Titanium Equity Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,9.9788
 2026-08-20,SIF-100,Titanium Equity Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,10.028
@@ -642,6 +644,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-100,Titanium Equity Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,10.3541
 2026-12-09,SIF-100,Titanium Equity Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,10.3402
 2026-12-10,SIF-100,Titanium Equity Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,10.2911
+2026-12-11,SIF-100,Titanium Equity Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,10.3208
 2026-05-20,SIF-101,Titanium Equity Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,10.0349
 2026-05-21,SIF-101,Titanium Equity Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,10.0424
 2026-05-22,SIF-101,Titanium Equity Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,10.0527
@@ -781,6 +784,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-101,Titanium Equity Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,10.8521
 2026-12-09,SIF-101,Titanium Equity Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,10.837
 2026-12-10,SIF-101,Titanium Equity Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,10.785
+2026-12-11,SIF-101,Titanium Equity Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,10.8156
 2026-05-20,SIF-102,Titanium Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.0349
 2026-05-21,SIF-102,Titanium Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.0424
 2026-05-22,SIF-102,Titanium Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.0527
@@ -920,6 +924,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-102,Titanium Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.8521
 2026-12-09,SIF-102,Titanium Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.837
 2026-12-10,SIF-102,Titanium Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.785
+2026-12-11,SIF-102,Titanium Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.8156
 2026-08-18,SIF-103,Titanium Equity Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,9.9954
 2026-08-19,SIF-103,Titanium Equity Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,9.9788
 2026-08-20,SIF-103,Titanium Equity Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,10.028
@@ -997,6 +1002,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-103,Titanium Equity Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,10.3541
 2026-12-09,SIF-103,Titanium Equity Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,10.3402
 2026-12-10,SIF-103,Titanium Equity Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,10.2911
+2026-12-11,SIF-103,Titanium Equity Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Equity Long-Short,Titanium SIF,10.3208
 2026-05-11,SIF-104,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,WSIF,9.9962
 2026-05-12,SIF-104,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,WSIF,9.803
 2026-05-13,SIF-104,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,WSIF,9.8227
@@ -1143,6 +1149,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-104,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,WSIF,10.924
 2026-12-09,SIF-104,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,WSIF,10.9317
 2026-12-10,SIF-104,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,WSIF,10.9378
+2026-12-11,SIF-104,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,WSIF,11.0365
 2026-05-11,SIF-105,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,WSIF,9.9929
 2026-05-12,SIF-105,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,WSIF,9.7992
 2026-05-13,SIF-105,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,WSIF,9.8184
@@ -1289,6 +1296,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-105,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,WSIF,10.7934
 2026-12-09,SIF-105,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,WSIF,10.8004
 2026-12-10,SIF-105,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,WSIF,10.8058
+2026-12-11,SIF-105,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,WSIF,10.9027
 2026-05-11,SIF-106,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,WSIF,9.9929
 2026-05-12,SIF-106,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,WSIF,9.7992
 2026-05-13,SIF-106,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,WSIF,9.8184
@@ -1435,6 +1443,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-106,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,WSIF,10.7934
 2026-12-09,SIF-106,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,WSIF,10.8004
 2026-12-10,SIF-106,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,WSIF,10.8058
+2026-12-11,SIF-106,WSIF Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,WSIF,10.9027
 2026-05-11,SIF-107,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,WSIF,9.9962
 2026-05-12,SIF-107,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,WSIF,9.8031
 2026-05-13,SIF-107,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,WSIF,9.8228
@@ -1581,6 +1590,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-107,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,WSIF,10.948
 2026-12-09,SIF-107,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,WSIF,10.9558
 2026-12-10,SIF-107,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,WSIF,10.9619
+2026-12-11,SIF-107,WSIF Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,WSIF,11.0608
 2026-05-11,SIF-108,WSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,WSIF,10.001
 2026-05-12,SIF-108,WSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,WSIF,9.8228
 2026-05-13,SIF-108,WSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,WSIF,9.8336
@@ -1727,6 +1737,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-108,WSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,WSIF,11.0055
 2026-12-09,SIF-108,WSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,WSIF,10.9837
 2026-12-10,SIF-108,WSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,WSIF,10.9762
+2026-12-11,SIF-108,WSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,WSIF,11.0267
 2025-10-24,SIF-11,Altiva Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Altiva SIF,10.0088
 2025-10-27,SIF-11,Altiva Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Altiva SIF,10.012
 2025-10-28,SIF-11,Altiva Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Altiva SIF,10.0131
@@ -2005,6 +2016,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-11,Altiva Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Altiva SIF,11.0735
 2026-12-09,SIF-11,Altiva Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Altiva SIF,11.0728
 2026-12-10,SIF-11,Altiva Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Altiva SIF,11.0693
+2026-12-11,SIF-11,Altiva Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Altiva SIF,11.0699
 2026-05-11,SIF-110,WSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,WSIF,9.9977
 2026-05-12,SIF-110,WSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,WSIF,9.819
 2026-05-13,SIF-110,WSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,WSIF,9.8293
@@ -2151,6 +2163,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-110,WSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,WSIF,10.8732
 2026-12-09,SIF-110,WSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,WSIF,10.8512
 2026-12-10,SIF-110,WSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,WSIF,10.8431
+2026-12-11,SIF-110,WSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,WSIF,10.8925
 2026-05-11,SIF-111,WSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,WSIF,9.9977
 2026-05-12,SIF-111,WSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,WSIF,9.819
 2026-05-13,SIF-111,WSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,WSIF,9.8293
@@ -2297,6 +2310,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-111,WSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,WSIF,10.8732
 2026-12-09,SIF-111,WSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,WSIF,10.8512
 2026-12-10,SIF-111,WSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,WSIF,10.8431
+2026-12-11,SIF-111,WSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,WSIF,10.8925
 2026-05-29,SIF-112,Arthaya Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,9.9913
 2026-06-01,SIF-112,Arthaya Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,10.0117
 2026-06-02,SIF-112,Arthaya Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,10.0015
@@ -2430,6 +2444,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-112,Arthaya Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,10.7788
 2026-12-09,SIF-112,Arthaya Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,10.7959
 2026-12-10,SIF-112,Arthaya Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,10.6907
+2026-12-11,SIF-112,Arthaya Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,10.78
 2026-05-29,SIF-114,Arthaya Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,9.9893
 2026-06-01,SIF-114,Arthaya Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,10.0085
 2026-06-02,SIF-114,Arthaya Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,9.998
@@ -2563,6 +2578,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-114,Arthaya Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,10.7073
 2026-12-09,SIF-114,Arthaya Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,10.724
 2026-12-10,SIF-114,Arthaya Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,10.6192
+2026-12-11,SIF-114,Arthaya Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Arthaya SIF,10.7076
 2026-05-29,SIF-115,Arthaya Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Arthaya SIF,9.9893
 2026-06-01,SIF-115,Arthaya Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Arthaya SIF,10.0085
 2026-06-02,SIF-115,Arthaya Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Arthaya SIF,9.998
@@ -2696,6 +2712,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-115,Arthaya Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Arthaya SIF,10.7073
 2026-12-09,SIF-115,Arthaya Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Arthaya SIF,10.724
 2026-12-10,SIF-115,Arthaya Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Arthaya SIF,10.6192
+2026-12-11,SIF-115,Arthaya Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Arthaya SIF,10.7076
 2026-05-18,SIF-116,qsif Sector Rotation Long-Short Fund,Direct Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.0096
 2026-05-19,SIF-116,qsif Sector Rotation Long-Short Fund,Direct Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.0108
 2026-05-20,SIF-116,qsif Sector Rotation Long-Short Fund,Direct Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.012
@@ -2837,6 +2854,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-116,qsif Sector Rotation Long-Short Fund,Direct Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.655
 2026-12-09,SIF-116,qsif Sector Rotation Long-Short Fund,Direct Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.7178
 2026-12-10,SIF-116,qsif Sector Rotation Long-Short Fund,Direct Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.5949
+2026-12-11,SIF-116,qsif Sector Rotation Long-Short Fund,Direct Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.5746
 2026-05-18,SIF-117,qsif Sector Rotation Long-Short Fund,Regular Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.0079
 2026-05-19,SIF-117,qsif Sector Rotation Long-Short Fund,Regular Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.0086
 2026-05-20,SIF-117,qsif Sector Rotation Long-Short Fund,Regular Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.0093
@@ -2978,6 +2996,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-117,qsif Sector Rotation Long-Short Fund,Regular Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.559
 2026-12-09,SIF-117,qsif Sector Rotation Long-Short Fund,Regular Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.6208
 2026-12-10,SIF-117,qsif Sector Rotation Long-Short Fund,Regular Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.4986
+2026-12-11,SIF-117,qsif Sector Rotation Long-Short Fund,Regular Plan,GROWTH OPTION,Sector Rotation,qsif SIF,10.478
 2026-05-18,SIF-118,qsif Sector Rotation Long-Short Fund,Direct Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.0096
 2026-05-19,SIF-118,qsif Sector Rotation Long-Short Fund,Direct Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.0108
 2026-05-20,SIF-118,qsif Sector Rotation Long-Short Fund,Direct Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.012
@@ -3119,6 +3138,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-118,qsif Sector Rotation Long-Short Fund,Direct Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.655
 2026-12-09,SIF-118,qsif Sector Rotation Long-Short Fund,Direct Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.7178
 2026-12-10,SIF-118,qsif Sector Rotation Long-Short Fund,Direct Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.5949
+2026-12-11,SIF-118,qsif Sector Rotation Long-Short Fund,Direct Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.5746
 2026-05-18,SIF-119,qsif Sector Rotation Long-Short Fund,Regular Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.0079
 2026-05-19,SIF-119,qsif Sector Rotation Long-Short Fund,Regular Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.0086
 2026-05-20,SIF-119,qsif Sector Rotation Long-Short Fund,Regular Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.0093
@@ -3260,6 +3280,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-119,qsif Sector Rotation Long-Short Fund,Regular Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.559
 2026-12-09,SIF-119,qsif Sector Rotation Long-Short Fund,Regular Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.6208
 2026-12-10,SIF-119,qsif Sector Rotation Long-Short Fund,Regular Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.4986
+2026-12-11,SIF-119,qsif Sector Rotation Long-Short Fund,Regular Plan,IDCW OPTION,Sector Rotation,qsif SIF,10.478
 2025-10-24,SIF-12,Altiva Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.0088
 2025-10-27,SIF-12,Altiva Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.012
 2025-10-28,SIF-12,Altiva Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.0131
@@ -3538,6 +3559,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-12,Altiva Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.5248
 2026-12-09,SIF-12,Altiva Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.5242
 2026-12-10,SIF-12,Altiva Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.5208
+2026-12-11,SIF-12,Altiva Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Altiva SIF,10.5214
 2026-06-10,SIF-120,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Altiva SIF,9.9692
 2026-06-11,SIF-120,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Altiva SIF,9.9363
 2026-06-12,SIF-120,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Altiva SIF,10.1302
@@ -3663,6 +3685,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-120,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Altiva SIF,10.9256
 2026-12-09,SIF-120,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Altiva SIF,10.9495
 2026-12-10,SIF-120,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Altiva SIF,10.8649
+2026-12-11,SIF-120,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Altiva SIF,10.9046
 2026-06-10,SIF-121,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Altiva SIF,9.9692
 2026-06-11,SIF-121,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Altiva SIF,9.9363
 2026-06-12,SIF-121,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Altiva SIF,10.1302
@@ -3788,6 +3811,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-121,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Altiva SIF,10.9258
 2026-12-09,SIF-121,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Altiva SIF,10.9497
 2026-12-10,SIF-121,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Altiva SIF,10.8651
+2026-12-11,SIF-121,Altiva Equity Ex- Top 100 Long - Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Altiva SIF,10.9048
 2026-06-10,SIF-122,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Altiva SIF,9.9678
 2026-06-11,SIF-122,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Altiva SIF,9.9344
 2026-06-12,SIF-122,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Altiva SIF,10.1278
@@ -3913,6 +3937,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-122,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Altiva SIF,10.8417
 2026-12-09,SIF-122,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Altiva SIF,10.8649
 2026-12-10,SIF-122,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Altiva SIF,10.7806
+2026-12-11,SIF-122,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Altiva SIF,10.8196
 2026-06-10,SIF-123,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Altiva SIF,9.9678
 2026-06-11,SIF-123,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Altiva SIF,9.9344
 2026-06-12,SIF-123,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Altiva SIF,10.1278
@@ -4038,6 +4063,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-123,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Altiva SIF,10.8416
 2026-12-09,SIF-123,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Altiva SIF,10.8649
 2026-12-10,SIF-123,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Altiva SIF,10.7805
+2026-12-11,SIF-123,Altiva Equity Ex- Top 100 Long - Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Altiva SIF,10.8195
 2026-06-08,SIF-124,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,9.996
 2026-06-09,SIF-124,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.0082
 2026-06-10,SIF-124,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.0
@@ -4166,6 +4192,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-124,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.4881
 2026-12-09,SIF-124,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.4969
 2026-12-10,SIF-124,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.4634
+2026-12-11,SIF-124,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.4809
 2026-06-08,SIF-125,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,9.9972
 2026-06-09,SIF-125,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.0098
 2026-06-10,SIF-125,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.0019
@@ -4294,6 +4321,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-125,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.5609
 2026-12-09,SIF-125,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.5701
 2026-12-10,SIF-125,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.5367
+2026-12-11,SIF-125,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.5546
 2026-06-08,SIF-126,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.0
 2026-06-09,SIF-126,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.0
 2026-06-10,SIF-126,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.0
@@ -4421,6 +4449,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-126,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.95
 2026-12-09,SIF-126,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.94
 2026-12-10,SIF-126,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.91
+2026-12-11,SIF-126,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.95
 2026-06-08,SIF-127,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.0
 2026-06-09,SIF-127,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.01
 2026-06-10,SIF-127,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.0
@@ -4548,6 +4577,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-127,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,11.03
 2026-12-09,SIF-127,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,11.02
 2026-12-10,SIF-127,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.99
+2026-12-11,SIF-127,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,11.04
 2026-06-25,SIF-128,RedHex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,RedHex SIF,10.02
 2026-06-29,SIF-128,RedHex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,RedHex SIF,10.0205
 2026-06-30,SIF-128,RedHex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,RedHex SIF,10.0355
@@ -4662,6 +4692,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-128,RedHex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,RedHex SIF,10.3197
 2026-12-09,SIF-128,RedHex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,RedHex SIF,10.3279
 2026-12-10,SIF-128,RedHex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,RedHex SIF,10.3245
+2026-12-11,SIF-128,RedHex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,RedHex SIF,10.3366
 2026-06-25,SIF-129,RedHex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,RedHex SIF,10.0213
 2026-06-29,SIF-129,RedHex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,RedHex SIF,10.0225
 2026-06-30,SIF-129,RedHex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,RedHex SIF,10.0376
@@ -4776,6 +4807,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-129,RedHex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,RedHex SIF,10.3508
 2026-12-09,SIF-129,RedHex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,RedHex SIF,10.3591
 2026-12-10,SIF-129,RedHex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,RedHex SIF,10.356
+2026-12-11,SIF-129,RedHex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,RedHex SIF,10.3683
 2025-10-29,SIF-13,Magnum Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Magnum SIF,10.0336
 2025-10-30,SIF-13,Magnum Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Magnum SIF,10.0227
 2025-10-31,SIF-13,Magnum Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Magnum SIF,9.9992
@@ -5051,6 +5083,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-13,Magnum Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Magnum SIF,10.5541
 2026-12-09,SIF-13,Magnum Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Magnum SIF,10.5503
 2026-12-10,SIF-13,Magnum Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Magnum SIF,10.5534
+2026-12-11,SIF-13,Magnum Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Magnum SIF,10.5993
 2026-06-25,SIF-130,RedHex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,RedHex SIF,10.0213
 2026-06-29,SIF-130,RedHex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,RedHex SIF,10.0225
 2026-06-30,SIF-130,RedHex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,RedHex SIF,10.0377
@@ -5165,6 +5198,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-130,RedHex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,RedHex SIF,10.352
 2026-12-09,SIF-130,RedHex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,RedHex SIF,10.3604
 2026-12-10,SIF-130,RedHex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,RedHex SIF,10.3572
+2026-12-11,SIF-130,RedHex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,RedHex SIF,10.3695
 2026-06-11,SIF-134,Platinum Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Platinum SIF,10.001
 2026-06-12,SIF-134,Platinum Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Platinum SIF,10.028
 2026-06-15,SIF-134,Platinum Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Platinum SIF,10.054
@@ -5289,6 +5323,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-134,Platinum Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Platinum SIF,10.372
 2026-12-09,SIF-134,Platinum Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Platinum SIF,10.38
 2026-12-10,SIF-134,Platinum Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Platinum SIF,10.363
+2026-12-11,SIF-134,Platinum Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Platinum SIF,10.383
 2026-06-11,SIF-135,Platinum Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.001
 2026-06-12,SIF-135,Platinum Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.028
 2026-06-15,SIF-135,Platinum Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.054
@@ -5413,6 +5448,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-135,Platinum Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.372
 2026-12-09,SIF-135,Platinum Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.38
 2026-12-10,SIF-135,Platinum Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.363
+2026-12-11,SIF-135,Platinum Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.383
 2026-06-11,SIF-136,Platinum Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Platinum SIF,10.001
 2026-06-12,SIF-136,Platinum Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Platinum SIF,10.027
 2026-06-15,SIF-136,Platinum Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Platinum SIF,10.051
@@ -5537,6 +5573,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-136,Platinum Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Platinum SIF,10.303
 2026-12-09,SIF-136,Platinum Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Platinum SIF,10.31
 2026-12-10,SIF-136,Platinum Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Platinum SIF,10.292
+2026-12-11,SIF-136,Platinum Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Platinum SIF,10.313
 2026-06-11,SIF-137,Platinum Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.001
 2026-06-12,SIF-137,Platinum Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.027
 2026-06-15,SIF-137,Platinum Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.051
@@ -5661,6 +5698,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-137,Platinum Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.303
 2026-12-09,SIF-137,Platinum Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.31
 2026-12-10,SIF-137,Platinum Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.292
+2026-12-11,SIF-137,Platinum Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Platinum SIF,10.313
 2026-07-23,SIF-138,Prism Hybrid Long - Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.0127
 2026-07-24,SIF-138,Prism Hybrid Long - Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.009
 2026-07-27,SIF-138,Prism Hybrid Long - Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.0198
@@ -5756,6 +5794,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-138,Prism Hybrid Long - Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.3203
 2026-12-09,SIF-138,Prism Hybrid Long - Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.3323
 2026-12-10,SIF-138,Prism Hybrid Long - Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.3215
+2026-12-11,SIF-138,Prism Hybrid Long - Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.3378
 2026-07-23,SIF-139,Prism Hybrid Long - Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.0149
 2026-07-24,SIF-139,Prism Hybrid Long - Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.0115
 2026-07-27,SIF-139,Prism Hybrid Long - Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.0233
@@ -5851,6 +5890,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-139,Prism Hybrid Long - Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.3678
 2026-12-09,SIF-139,Prism Hybrid Long - Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.3802
 2026-12-10,SIF-139,Prism Hybrid Long - Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.3697
+2026-12-11,SIF-139,Prism Hybrid Long - Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Prism SIF,10.3864
 2025-10-29,SIF-14,Magnum Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Magnum SIF,10.0357
 2025-10-30,SIF-14,Magnum Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Magnum SIF,10.025
 2025-10-31,SIF-14,Magnum Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Magnum SIF,10.0017
@@ -6126,6 +6166,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-14,Magnum Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Magnum SIF,10.6368
 2026-12-09,SIF-14,Magnum Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Magnum SIF,10.6332
 2026-12-10,SIF-14,Magnum Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Magnum SIF,10.6364
+2026-12-11,SIF-14,Magnum Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Magnum SIF,10.6829
 2026-06-29,SIF-140,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,9.9808
 2026-06-30,SIF-140,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,10.0487
 2026-07-01,SIF-140,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,10.0897
@@ -6239,6 +6280,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-140,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,11.3597
 2026-12-09,SIF-140,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,11.3978
 2026-12-10,SIF-140,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,11.3196
+2026-12-11,SIF-140,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,11.3624
 2026-09-10,SIF-141,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,11.355
 2026-09-11,SIF-141,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,11.3877
 2026-09-15,SIF-141,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,11.0907
@@ -6299,6 +6341,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-141,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,11.3597
 2026-12-09,SIF-141,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,11.3978
 2026-12-10,SIF-141,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,11.3196
+2026-12-11,SIF-141,DynaSIF Equity Ex-Top 100 Long - Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,11.3624
 2026-06-29,SIF-143,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,9.9775
 2026-06-30,SIF-143,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,10.0449
 2026-07-01,SIF-143,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,10.0853
@@ -6412,6 +6455,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-143,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,11.2597
 2026-12-09,SIF-143,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,11.2969
 2026-12-10,SIF-143,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,11.2188
+2026-12-11,SIF-143,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,DynaSIF SIF,11.2607
 2026-06-29,SIF-144,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,9.9775
 2026-06-30,SIF-144,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,10.0449
 2026-07-01,SIF-144,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,10.0853
@@ -6525,6 +6569,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-144,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,11.2597
 2026-12-09,SIF-144,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,11.2969
 2026-12-10,SIF-144,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,11.2188
+2026-12-11,SIF-144,DynaSIF Equity Ex-Top 100 Long - Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,DynaSIF SIF,11.2607
 2026-07-09,SIF-145,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,Growth,Hybrid Long-Short,Infinity SIF,10.061
 2026-07-10,SIF-145,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,Growth,Hybrid Long-Short,Infinity SIF,10.078
 2026-07-13,SIF-145,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,Growth,Hybrid Long-Short,Infinity SIF,10.094
@@ -6630,6 +6675,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-145,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,Growth,Hybrid Long-Short,Infinity SIF,10.687
 2026-12-09,SIF-145,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,Growth,Hybrid Long-Short,Infinity SIF,10.689
 2026-12-10,SIF-145,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,Growth,Hybrid Long-Short,Infinity SIF,10.659
+2026-12-11,SIF-145,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,Growth,Hybrid Long-Short,Infinity SIF,10.668
 2026-07-09,SIF-146,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,Growth,Hybrid Long-Short,Infinity SIF,10.06
 2026-07-10,SIF-146,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,Growth,Hybrid Long-Short,Infinity SIF,10.077
 2026-07-13,SIF-146,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,Growth,Hybrid Long-Short,Infinity SIF,10.092
@@ -6735,6 +6781,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-146,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,Growth,Hybrid Long-Short,Infinity SIF,10.635
 2026-12-09,SIF-146,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,Growth,Hybrid Long-Short,Infinity SIF,10.638
 2026-12-10,SIF-146,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,Growth,Hybrid Long-Short,Infinity SIF,10.607
+2026-12-11,SIF-146,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,Growth,Hybrid Long-Short,Infinity SIF,10.616
 2026-07-09,SIF-147,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.06
 2026-07-10,SIF-147,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.077
 2026-07-13,SIF-147,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.092
@@ -6840,6 +6887,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-147,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.635
 2026-12-09,SIF-147,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.638
 2026-12-10,SIF-147,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.607
+2026-12-11,SIF-147,INFINITY HYBRID LONG-SHORT FUND,Regular Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.616
 2026-07-09,SIF-148,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.061
 2026-07-10,SIF-148,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.078
 2026-07-13,SIF-148,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.094
@@ -6945,6 +6993,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-148,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.687
 2026-12-09,SIF-148,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.689
 2026-12-10,SIF-148,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.659
+2026-12-11,SIF-148,INFINITY HYBRID LONG-SHORT FUND,Direct Plan,IDCW,Hybrid Long-Short,Infinity SIF,10.668
 2026-07-24,SIF-149,Summit Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,SUMMIT SIF,9.98
 2026-07-27,SIF-149,Summit Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,SUMMIT SIF,10.03
 2026-07-28,SIF-149,Summit Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,SUMMIT SIF,10.05
@@ -7039,6 +7088,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-149,Summit Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,SUMMIT SIF,11.33
 2026-12-09,SIF-149,Summit Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,SUMMIT SIF,11.37
 2026-12-10,SIF-149,Summit Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,SUMMIT SIF,11.32
+2026-12-11,SIF-149,Summit Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,SUMMIT SIF,11.37
 2025-10-29,SIF-15,Magnum Hybrid Long Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.0357
 2025-10-30,SIF-15,Magnum Hybrid Long Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.025
 2025-10-31,SIF-15,Magnum Hybrid Long Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.0017
@@ -7314,6 +7364,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-15,Magnum Hybrid Long Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.6429
 2026-12-09,SIF-15,Magnum Hybrid Long Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.6393
 2026-12-10,SIF-15,Magnum Hybrid Long Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.6425
+2026-12-11,SIF-15,Magnum Hybrid Long Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.689
 2026-07-24,SIF-150,Summit Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,SUMMIT SIF,9.98
 2026-07-27,SIF-150,Summit Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,SUMMIT SIF,10.03
 2026-07-28,SIF-150,Summit Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,SUMMIT SIF,10.05
@@ -7408,6 +7459,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-150,Summit Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,SUMMIT SIF,11.26
 2026-12-09,SIF-150,Summit Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,SUMMIT SIF,11.3
 2026-12-10,SIF-150,Summit Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,SUMMIT SIF,11.24
+2026-12-11,SIF-150,Summit Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,SUMMIT SIF,11.3
 2026-07-24,SIF-151,Summit Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,SUMMIT SIF,9.98
 2026-07-27,SIF-151,Summit Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,SUMMIT SIF,10.03
 2026-07-28,SIF-151,Summit Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,SUMMIT SIF,10.05
@@ -7502,6 +7554,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-151,Summit Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,SUMMIT SIF,11.33
 2026-12-09,SIF-151,Summit Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,SUMMIT SIF,11.37
 2026-12-10,SIF-151,Summit Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,SUMMIT SIF,11.32
+2026-12-11,SIF-151,Summit Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,SUMMIT SIF,11.37
 2026-07-24,SIF-152,Summit Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,SUMMIT SIF,9.98
 2026-07-27,SIF-152,Summit Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,SUMMIT SIF,10.03
 2026-07-28,SIF-152,Summit Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,SUMMIT SIF,10.05
@@ -7596,6 +7649,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-152,Summit Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,SUMMIT SIF,11.26
 2026-12-09,SIF-152,Summit Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,SUMMIT SIF,11.3
 2026-12-10,SIF-152,Summit Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,SUMMIT SIF,11.24
+2026-12-11,SIF-152,Summit Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,SUMMIT SIF,11.3
 2026-09-01,SIF-153,Apex Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Apex SIF,10.01
 2026-09-02,SIF-153,Apex Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Apex SIF,10.02
 2026-09-03,SIF-153,Apex Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Apex SIF,10.02
@@ -7663,6 +7717,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-153,Apex Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Apex SIF,10.72
 2026-12-09,SIF-153,Apex Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Apex SIF,10.72
 2026-12-10,SIF-153,Apex Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Apex SIF,10.71
+2026-12-11,SIF-153,Apex Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Apex SIF,10.73
 2026-09-01,SIF-154,Apex Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Apex SIF,10.01
 2026-09-02,SIF-154,Apex Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Apex SIF,10.01
 2026-09-03,SIF-154,Apex Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Apex SIF,10.02
@@ -7730,6 +7785,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-154,Apex Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Apex SIF,10.66
 2026-12-09,SIF-154,Apex Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Apex SIF,10.67
 2026-12-10,SIF-154,Apex Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Apex SIF,10.65
+2026-12-11,SIF-154,Apex Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Apex SIF,10.68
 2026-09-01,SIF-155,Apex Equity Ex-Top 100 Long-short Fund,Direct Plan,Growth,Equity Ex-Top 100,Apex SIF,10.01
 2026-09-02,SIF-155,Apex Equity Ex-Top 100 Long-short Fund,Direct Plan,Growth,Equity Ex-Top 100,Apex SIF,10.01
 2026-09-03,SIF-155,Apex Equity Ex-Top 100 Long-short Fund,Direct Plan,Growth,Equity Ex-Top 100,Apex SIF,10.02
@@ -7797,6 +7853,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-155,Apex Equity Ex-Top 100 Long-short Fund,Direct Plan,Growth,Equity Ex-Top 100,Apex SIF,10.29
 2026-12-09,SIF-155,Apex Equity Ex-Top 100 Long-short Fund,Direct Plan,Growth,Equity Ex-Top 100,Apex SIF,10.31
 2026-12-10,SIF-155,Apex Equity Ex-Top 100 Long-short Fund,Direct Plan,Growth,Equity Ex-Top 100,Apex SIF,10.31
+2026-12-11,SIF-155,Apex Equity Ex-Top 100 Long-short Fund,Direct Plan,Growth,Equity Ex-Top 100,Apex SIF,10.3
 2026-09-01,SIF-156,Apex Equity Ex-Top 100 Long-short Fund,Regular Plan,Growth,Equity Ex-Top 100,Apex SIF,10.01
 2026-09-02,SIF-156,Apex Equity Ex-Top 100 Long-short Fund,Regular Plan,Growth,Equity Ex-Top 100,Apex SIF,10.01
 2026-09-03,SIF-156,Apex Equity Ex-Top 100 Long-short Fund,Regular Plan,Growth,Equity Ex-Top 100,Apex SIF,10.02
@@ -7864,6 +7921,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-156,Apex Equity Ex-Top 100 Long-short Fund,Regular Plan,Growth,Equity Ex-Top 100,Apex SIF,10.24
 2026-12-09,SIF-156,Apex Equity Ex-Top 100 Long-short Fund,Regular Plan,Growth,Equity Ex-Top 100,Apex SIF,10.26
 2026-12-10,SIF-156,Apex Equity Ex-Top 100 Long-short Fund,Regular Plan,Growth,Equity Ex-Top 100,Apex SIF,10.26
+2026-12-11,SIF-156,Apex Equity Ex-Top 100 Long-short Fund,Regular Plan,Growth,Equity Ex-Top 100,Apex SIF,10.25
 2026-09-02,SIF-157,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Magnum SIF,9.963
 2026-09-03,SIF-157,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Magnum SIF,9.9825
 2026-09-04,SIF-157,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Magnum SIF,10.0066
@@ -7930,6 +7988,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-157,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Magnum SIF,10.1302
 2026-12-09,SIF-157,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Magnum SIF,10.1772
 2026-12-10,SIF-157,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Magnum SIF,10.2021
+2026-12-11,SIF-157,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Magnum SIF,10.2162
 2026-09-02,SIF-158,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Magnum SIF,9.963
 2026-09-03,SIF-158,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Magnum SIF,9.9825
 2026-09-04,SIF-158,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Magnum SIF,10.0066
@@ -7996,6 +8055,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-158,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Magnum SIF,10.1203
 2026-12-09,SIF-158,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Magnum SIF,10.1673
 2026-12-10,SIF-158,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Magnum SIF,10.1922
+2026-12-11,SIF-158,Magnum Equity Ex-Top 100 Long Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Magnum SIF,10.2062
 2026-09-02,SIF-159,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Magnum SIF,9.9655
 2026-09-03,SIF-159,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Magnum SIF,9.9854
 2026-09-04,SIF-159,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Magnum SIF,10.0098
@@ -8062,6 +8122,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-159,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Magnum SIF,10.1657
 2026-12-09,SIF-159,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Magnum SIF,10.2132
 2026-12-10,SIF-159,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Magnum SIF,10.2385
+2026-12-11,SIF-159,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Magnum SIF,10.2529
 2025-10-29,SIF-16,Magnum Hybrid Long Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.0336
 2025-10-30,SIF-16,Magnum Hybrid Long Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.0227
 2025-10-31,SIF-16,Magnum Hybrid Long Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Magnum SIF,9.9992
@@ -8337,6 +8398,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-16,Magnum Hybrid Long Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.5532
 2026-12-09,SIF-16,Magnum Hybrid Long Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.5494
 2026-12-10,SIF-16,Magnum Hybrid Long Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.5525
+2026-12-11,SIF-16,Magnum Hybrid Long Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Magnum SIF,10.5983
 2026-09-02,SIF-160,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Magnum SIF,9.9655
 2026-09-03,SIF-160,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Magnum SIF,9.9854
 2026-09-04,SIF-160,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Magnum SIF,10.0098
@@ -8403,6 +8465,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-160,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Magnum SIF,10.1658
 2026-12-09,SIF-160,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Magnum SIF,10.2133
 2026-12-10,SIF-160,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Magnum SIF,10.2386
+2026-12-11,SIF-160,Magnum Equity Ex-Top 100 Long Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Magnum SIF,10.253
 2026-10-05,SIF-161,Altiva Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Altiva SIF,10.017
 2026-10-06,SIF-161,Altiva Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Altiva SIF,10.1049
 2026-10-07,SIF-161,Altiva Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Altiva SIF,10.0517
@@ -8448,6 +8511,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-161,Altiva Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Altiva SIF,11.2794
 2026-12-09,SIF-161,Altiva Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Altiva SIF,11.2937
 2026-12-10,SIF-161,Altiva Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Altiva SIF,11.2474
+2026-12-11,SIF-161,Altiva Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Altiva SIF,11.3381
 2026-10-05,SIF-162,Altiva Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,Altiva SIF,10.0196
 2026-10-06,SIF-162,Altiva Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,Altiva SIF,10.1081
 2026-10-07,SIF-162,Altiva Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,Altiva SIF,10.0553
@@ -8493,6 +8557,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-162,Altiva Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,Altiva SIF,11.3141
 2026-12-09,SIF-162,Altiva Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,Altiva SIF,11.329
 2026-12-10,SIF-162,Altiva Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,Altiva SIF,11.2831
+2026-12-11,SIF-162,Altiva Equity Long-Short Fund,Direct Plan,IDCW,Equity Long-Short,Altiva SIF,11.3745
 2026-10-05,SIF-163,Altiva Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Altiva SIF,10.0196
 2026-10-06,SIF-163,Altiva Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Altiva SIF,10.1081
 2026-10-07,SIF-163,Altiva Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Altiva SIF,10.0553
@@ -8538,6 +8603,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-163,Altiva Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Altiva SIF,11.3141
 2026-12-09,SIF-163,Altiva Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Altiva SIF,11.3289
 2026-12-10,SIF-163,Altiva Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Altiva SIF,11.283
+2026-12-11,SIF-163,Altiva Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Altiva SIF,11.3744
 2026-10-05,SIF-164,Altiva Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,Altiva SIF,10.017
 2026-10-06,SIF-164,Altiva Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,Altiva SIF,10.1049
 2026-10-07,SIF-164,Altiva Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,Altiva SIF,10.0517
@@ -8583,6 +8649,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-164,Altiva Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,Altiva SIF,11.2792
 2026-12-09,SIF-164,Altiva Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,Altiva SIF,11.2935
 2026-12-10,SIF-164,Altiva Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,Altiva SIF,11.2473
+2026-12-11,SIF-164,Altiva Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,Altiva SIF,11.3379
 2026-10-16,SIF-165,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.0191
 2026-10-19,SIF-165,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.0189
 2026-10-21,SIF-165,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.0062
@@ -8620,6 +8687,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-165,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.1694
 2026-12-09,SIF-165,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.1823
 2026-12-10,SIF-165,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.1666
+2026-12-11,SIF-165,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.1889
 2026-10-16,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.0208
 2026-10-19,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.0217
 2026-10-21,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.0096
@@ -8657,6 +8725,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.1905
 2026-12-09,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.2038
 2026-12-10,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.1885
+2026-12-11,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.2112
 2026-10-16,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.0208
 2026-10-19,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.0217
 2026-10-21,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.0096
@@ -8694,6 +8763,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.1905
 2026-12-09,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.2038
 2026-12-10,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.1885
+2026-12-11,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.2112
 2026-10-16,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.0191
 2026-10-19,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.0189
 2026-10-21,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.0062
@@ -8731,6 +8801,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.1694
 2026-12-09,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.1823
 2026-12-10,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.1666
+2026-12-11,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.1889
 2026-10-16,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.0191
 2026-10-19,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.0189
 2026-10-21,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.0062
@@ -8768,6 +8839,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.1694
 2026-12-09,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.1823
 2026-12-10,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.1666
+2026-12-11,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.1889
 2026-10-16,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.0208
 2026-10-19,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.0217
 2026-10-21,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.0096
@@ -8805,6 +8877,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.1905
 2026-12-09,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.2038
 2026-12-10,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.1885
+2026-12-11,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.2112
 2026-10-26,SIF-171,MSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,MSIF,10.0178
 2026-10-27,SIF-171,MSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,MSIF,10.0228
 2026-10-28,SIF-171,MSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,MSIF,10.0076
@@ -8836,6 +8909,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-171,MSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,MSIF,10.5357
 2026-12-09,SIF-171,MSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,MSIF,10.5373
 2026-12-10,SIF-171,MSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,MSIF,10.4451
+2026-12-11,SIF-171,MSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,MSIF,10.489
 2026-10-26,SIF-172,MSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,MSIF,10.0207
 2026-10-27,SIF-172,MSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,MSIF,10.0263
 2026-10-28,SIF-172,MSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,MSIF,10.0117
@@ -8867,6 +8941,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-172,MSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,MSIF,10.565
 2026-12-09,SIF-172,MSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,MSIF,10.5673
 2026-12-10,SIF-172,MSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,MSIF,10.4754
+2026-12-11,SIF-172,MSIF Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,MSIF,10.5208
 2026-10-26,SIF-174,MSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,MSIF,10.0178
 2026-10-27,SIF-174,MSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,MSIF,10.0228
 2026-10-28,SIF-174,MSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,MSIF,10.0076
@@ -8898,6 +8973,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-174,MSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,MSIF,10.5357
 2026-12-09,SIF-174,MSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,MSIF,10.5373
 2026-12-10,SIF-174,MSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,MSIF,10.4448
+2026-12-11,SIF-174,MSIF Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,MSIF,10.4887
 2026-11-04,SIF-175,Summit Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.01
 2026-11-05,SIF-175,Summit Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.02
 2026-11-06,SIF-175,Summit Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.03
@@ -8923,6 +8999,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-175,Summit Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1212
 2026-12-09,SIF-175,Summit Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1027
 2026-12-10,SIF-175,Summit Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1331
+2026-12-11,SIF-175,Summit Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1156
 2026-11-04,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.01
 2026-11-05,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.02
 2026-11-06,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.03
@@ -8948,6 +9025,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1176
 2026-12-09,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.0991
 2026-12-10,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1295
+2026-12-11,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1121
 2026-11-04,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.01
 2026-11-05,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.02
 2026-11-06,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.02
@@ -8973,6 +9051,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1108
 2026-12-09,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.092
 2026-12-10,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1222
+2026-12-11,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1045
 2026-11-04,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.01
 2026-11-05,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.02
 2026-11-06,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.02
@@ -8998,6 +9077,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1118
 2026-12-09,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.093
 2026-12-10,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1232
+2026-12-11,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1055
 2026-11-09,SIF-181,Eminence Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0197
 2026-11-11,SIF-181,Eminence Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0203
 2026-11-12,SIF-181,Eminence Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0209
@@ -9019,6 +9099,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-181,Eminence Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0086
 2026-12-09,SIF-181,Eminence Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0282
 2026-12-10,SIF-181,Eminence Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0257
+2026-12-11,SIF-181,Eminence Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0301
 2026-11-09,SIF-183,Eminence Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0178
 2026-11-11,SIF-183,Eminence Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0177
 2026-11-12,SIF-183,Eminence Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Eminence SIF,10.018
@@ -9040,6 +9121,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-183,Eminence Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Eminence SIF,9.9972
 2026-12-09,SIF-183,Eminence Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0165
 2026-12-10,SIF-183,Eminence Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0137
+2026-12-11,SIF-183,Eminence Hybrid Long Short Fund,Regular Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0178
 2026-11-11,SIF-186,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Select SIF,10.0409
 2026-11-12,SIF-186,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Select SIF,10.1562
 2026-11-13,SIF-186,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Select SIF,10.1694
@@ -9060,6 +9142,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-186,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Select SIF,10.3202
 2026-12-09,SIF-186,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Select SIF,10.3415
 2026-12-10,SIF-186,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Select SIF,10.3618
+2026-12-11,SIF-186,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,Growth,Equity Ex-Top 100,Select SIF,10.3682
 2026-11-11,SIF-188,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Select SIF,10.0392
 2026-11-12,SIF-188,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Select SIF,10.1539
 2026-11-13,SIF-188,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Select SIF,10.1667
@@ -9080,6 +9163,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-188,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Select SIF,10.3035
 2026-12-09,SIF-188,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Select SIF,10.3242
 2026-12-10,SIF-188,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Select SIF,10.3439
+2026-12-11,SIF-188,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW,Equity Ex-Top 100,Select SIF,10.3498
 2026-11-11,SIF-189,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Select SIF,10.0409
 2026-11-12,SIF-189,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Select SIF,10.1562
 2026-11-13,SIF-189,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Select SIF,10.1694
@@ -9100,6 +9184,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-189,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Select SIF,10.3202
 2026-12-09,SIF-189,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Select SIF,10.3415
 2026-12-10,SIF-189,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Select SIF,10.3618
+2026-12-11,SIF-189,Select Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW,Equity Ex-Top 100,Select SIF,10.3682
 2025-12-03,SIF-19,Diviniti Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,1000.953
 2025-12-04,SIF-19,Diviniti Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,1001.344
 2025-12-05,SIF-19,Diviniti Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,1003.7033
@@ -9351,6 +9436,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-19,Diviniti Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,950.4078
 2026-12-09,SIF-19,Diviniti Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,951.87
 2026-12-10,SIF-19,Diviniti Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,946.2912
+2026-12-11,SIF-19,Diviniti Equity Long Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,952.8709
 2026-11-11,SIF-190,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Select SIF,10.0392
 2026-11-12,SIF-190,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Select SIF,10.1539
 2026-11-13,SIF-190,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Select SIF,10.1667
@@ -9371,6 +9457,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-190,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Select SIF,10.3035
 2026-12-09,SIF-190,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Select SIF,10.3242
 2026-12-10,SIF-190,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Select SIF,10.3439
+2026-12-11,SIF-190,Select Equity Ex-Top 100 Long-Short Fund,Regular Plan,Growth,Equity Ex-Top 100,Select SIF,10.3498
 2026-12-01,SIF-191,H-SIF Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,10.0018
 2026-12-03,SIF-191,H-SIF Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,9.9807
 2026-12-04,SIF-191,H-SIF Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,9.979
@@ -9378,6 +9465,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-191,H-SIF Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,10.0085
 2026-12-09,SIF-191,H-SIF Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,10.0116
 2026-12-10,SIF-191,H-SIF Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,9.9995
+2026-12-11,SIF-191,H-SIF Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,10.008
 2026-12-01,SIF-192,H-SIF Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,10.0018
 2026-12-03,SIF-192,H-SIF Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,9.9807
 2026-12-04,SIF-192,H-SIF Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,9.979
@@ -9385,6 +9473,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-192,H-SIF Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,10.0085
 2026-12-09,SIF-192,H-SIF Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,10.0116
 2026-12-10,SIF-192,H-SIF Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,9.9995
+2026-12-11,SIF-192,H-SIF Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,10.008
 2026-12-01,SIF-193,H-SIF Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,10.0021
 2026-12-03,SIF-193,H-SIF Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,9.9813
 2026-12-04,SIF-193,H-SIF Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,9.9798
@@ -9392,6 +9481,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-193,H-SIF Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,10.0104
 2026-12-09,SIF-193,H-SIF Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,10.0138
 2026-12-10,SIF-193,H-SIF Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,10.0019
+2026-12-11,SIF-193,H-SIF Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,H-SIF,10.0106
 2026-12-01,SIF-194,H-SIF Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,10.0021
 2026-12-03,SIF-194,H-SIF Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,9.9813
 2026-12-04,SIF-194,H-SIF Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,9.9798
@@ -9399,10 +9489,15 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-194,H-SIF Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,10.0104
 2026-12-09,SIF-194,H-SIF Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,10.0138
 2026-12-10,SIF-194,H-SIF Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,10.0019
+2026-12-11,SIF-194,H-SIF Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,H-SIF,10.0106
 2026-12-10,SIF-196,Infinity Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Infinity SIF,10.015
+2026-12-11,SIF-196,Infinity Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Infinity SIF,10.019
 2026-12-10,SIF-197,Infinity Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Infinity SIF,10.013
+2026-12-11,SIF-197,Infinity Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Infinity SIF,10.017
 2026-12-10,SIF-198,Infinity Equity Long-Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,Infinity SIF,10.015
+2026-12-11,SIF-198,Infinity Equity Long-Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,Infinity SIF,10.019
 2026-12-10,SIF-199,Infinity Equity Long-Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Infinity SIF,10.013
+2026-12-11,SIF-199,Infinity Equity Long-Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Infinity SIF,10.017
 2025-10-08,SIF-2,qsif Equity Long-Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,qsif SIF,10.0053
 2025-10-09,SIF-2,qsif Equity Long-Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,qsif SIF,10.0152
 2025-10-10,SIF-2,qsif Equity Long-Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,qsif SIF,10.0167
@@ -9691,6 +9786,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-2,qsif Equity Long-Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,qsif SIF,11.3022
 2026-12-09,SIF-2,qsif Equity Long-Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,qsif SIF,11.3167
 2026-12-10,SIF-2,qsif Equity Long-Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,qsif SIF,11.2131
+2026-12-11,SIF-2,qsif Equity Long-Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,qsif SIF,11.2435
 2025-12-03,SIF-20,Diviniti Equity Long Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,1000.953
 2025-12-04,SIF-20,Diviniti Equity Long Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,1001.344
 2025-12-05,SIF-20,Diviniti Equity Long Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,1003.7033
@@ -9942,6 +10038,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-20,Diviniti Equity Long Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,950.4078
 2026-12-09,SIF-20,Diviniti Equity Long Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,951.87
 2026-12-10,SIF-20,Diviniti Equity Long Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,946.2912
+2026-12-11,SIF-20,Diviniti Equity Long Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,952.8709
 2025-12-03,SIF-21,Diviniti Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,1000.8263
 2025-12-04,SIF-21,Diviniti Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,1001.1751
 2025-12-05,SIF-21,Diviniti Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,1003.4917
@@ -10193,6 +10290,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-21,Diviniti Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,936.078
 2026-12-09,SIF-21,Diviniti Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,937.4807
 2026-12-10,SIF-21,Diviniti Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,931.9489
+2026-12-11,SIF-21,Diviniti Equity Long Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,Diviniti SIF,938.3913
 2025-12-03,SIF-22,Diviniti Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,1000.8263
 2025-12-04,SIF-22,Diviniti Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,1001.1751
 2025-12-05,SIF-22,Diviniti Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,1003.4917
@@ -10444,6 +10542,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-22,Diviniti Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,936.078
 2026-12-09,SIF-22,Diviniti Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,937.4807
 2026-12-10,SIF-22,Diviniti Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,931.9489
+2026-12-11,SIF-22,Diviniti Equity Long Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,Diviniti SIF,938.3913
 2025-11-13,SIF-23,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,10.0111
 2025-11-14,SIF-23,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,10.0045
 2025-11-17,SIF-23,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,10.032
@@ -10709,6 +10808,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-23,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,11.7019
 2026-12-09,SIF-23,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,11.7141
 2026-12-10,SIF-23,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,11.597
+2026-12-11,SIF-23,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,11.5692
 2025-11-13,SIF-24,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,10.0109
 2025-11-14,SIF-24,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,10.0043
 2025-11-17,SIF-24,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,10.0317
@@ -10974,6 +11074,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-24,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,11.7019
 2026-12-09,SIF-24,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,11.7141
 2026-12-10,SIF-24,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,11.597
+2026-12-11,SIF-24,qsif Equity Ex-Top 100 Long-Short Fund,Direct Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,11.5692
 2025-11-13,SIF-25,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,10.0102
 2025-11-14,SIF-25,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,10.0032
 2025-11-17,SIF-25,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,10.0293
@@ -11239,6 +11340,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-25,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,11.5287
 2026-12-09,SIF-25,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,11.5402
 2026-12-10,SIF-25,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,11.4244
+2026-12-11,SIF-25,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Ex-Top 100,qsif SIF,11.3966
 2025-11-13,SIF-26,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,10.0102
 2025-11-14,SIF-26,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,10.0032
 2025-11-17,SIF-26,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,10.0294
@@ -11504,6 +11606,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-26,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,11.5287
 2026-12-09,SIF-26,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,11.5402
 2026-12-10,SIF-26,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,11.4244
+2026-12-11,SIF-26,qsif Equity Ex-Top 100 Long-Short Fund,Regular Plan,IDCW OPTION,Equity Ex-Top 100,qsif SIF,11.3966
 2025-12-17,SIF-27,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.0002
 2025-12-18,SIF-27,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,9.9981
 2025-12-19,SIF-27,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.0175
@@ -11745,6 +11848,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-27,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.5987
 2026-12-09,SIF-27,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.5943
 2026-12-10,SIF-27,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.545
+2026-12-11,SIF-27,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.5838
 2025-12-17,SIF-28,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.0029
 2025-12-18,SIF-28,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.0013
 2025-12-19,SIF-28,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.0212
@@ -11986,6 +12090,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-28,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.7896
 2026-12-09,SIF-28,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.7856
 2026-12-10,SIF-28,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.736
+2026-12-11,SIF-28,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW REINVESTMENT OPTION,Hybrid Long-Short,Titanium SIF,10.776
 2025-12-17,SIF-29,Titanium Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.0002
 2025-12-18,SIF-29,Titanium Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,9.9981
 2025-12-19,SIF-29,Titanium Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.0175
@@ -12227,6 +12332,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-29,Titanium Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.5987
 2026-12-09,SIF-29,Titanium Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.5943
 2026-12-10,SIF-29,Titanium Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.545
+2026-12-11,SIF-29,Titanium Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.5838
 2025-10-08,SIF-3,qsif Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,qsif SIF,10.0046
 2025-10-09,SIF-3,qsif Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,qsif SIF,10.0141
 2025-10-10,SIF-3,qsif Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,qsif SIF,10.0152
@@ -12515,6 +12621,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-3,qsif Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,qsif SIF,11.1134
 2026-12-09,SIF-3,qsif Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,qsif SIF,11.1273
 2026-12-10,SIF-3,qsif Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,qsif SIF,11.0251
+2026-12-11,SIF-3,qsif Equity Long-Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,qsif SIF,11.0546
 2025-12-17,SIF-30,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.0002
 2025-12-18,SIF-30,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,9.9981
 2025-12-19,SIF-30,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.0175
@@ -12756,6 +12863,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-30,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.5987
 2026-12-09,SIF-30,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.5943
 2026-12-10,SIF-30,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.545
+2026-12-11,SIF-30,Titanium Hybrid Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.5838
 2025-12-17,SIF-31,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.0029
 2025-12-18,SIF-31,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.0013
 2025-12-19,SIF-31,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.0212
@@ -12997,6 +13105,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-31,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.7896
 2026-12-09,SIF-31,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.7856
 2026-12-10,SIF-31,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.736
+2026-12-11,SIF-31,Titanium Hybrid Long-Short Fund,Direct Plan,IDCW PAYOUT OPTION,Hybrid Long-Short,Titanium SIF,10.776
 2025-12-17,SIF-32,Titanium Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.0029
 2025-12-18,SIF-32,Titanium Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.0013
 2025-12-19,SIF-32,Titanium Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.0212
@@ -13238,6 +13347,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-32,Titanium Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.7896
 2026-12-09,SIF-32,Titanium Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.7856
 2026-12-10,SIF-32,Titanium Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.736
+2026-12-11,SIF-32,Titanium Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,Titanium SIF,10.776
 2026-02-05,SIF-33,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,9.99
 2026-02-06,SIF-33,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,9.99
 2026-02-09,SIF-33,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,10.05
@@ -13446,6 +13556,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-33,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,10.4
 2026-12-09,SIF-33,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,10.41
 2026-12-10,SIF-33,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,10.39
+2026-12-11,SIF-33,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,10.41
 2026-02-05,SIF-34,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,9.99
 2026-02-06,SIF-34,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,9.99
 2026-02-09,SIF-34,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,10.04
@@ -13654,6 +13765,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-34,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,10.28
 2026-12-09,SIF-34,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,10.3
 2026-12-10,SIF-34,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,10.27
+2026-12-11,SIF-34,iSIF Equity Ex-Top 100 Long-Short Fund,,,Equity Ex-Top 100,iSIF SIF,10.29
 2026-02-05,SIF-35,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,10.0175
 2026-02-06,SIF-35,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,10.0046
 2026-02-09,SIF-35,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,10.067
@@ -13862,6 +13974,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-35,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,10.9454
 2026-12-09,SIF-35,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,10.9525
 2026-12-10,SIF-35,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,10.9012
+2026-12-11,SIF-35,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,10.9999
 2026-02-05,SIF-36,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,10.0179
 2026-02-06,SIF-36,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,10.0054
 2026-02-09,SIF-36,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,10.069
@@ -14070,6 +14183,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-36,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,11.0737
 2026-12-09,SIF-36,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,11.0812
 2026-12-10,SIF-36,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,11.0297
+2026-12-11,SIF-36,iSIF Hybrid Long-Short Fund,,,Hybrid Long-Short,iSIF SIF,11.1299
 2025-10-08,SIF-4,qsif Equity Long-Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,qsif SIF,10.0046
 2025-10-09,SIF-4,qsif Equity Long-Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,qsif SIF,10.0141
 2025-10-10,SIF-4,qsif Equity Long-Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,qsif SIF,10.0153
@@ -14358,6 +14472,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-4,qsif Equity Long-Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,qsif SIF,11.1134
 2026-12-09,SIF-4,qsif Equity Long-Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,qsif SIF,11.1273
 2026-12-10,SIF-4,qsif Equity Long-Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,qsif SIF,11.0251
+2026-12-11,SIF-4,qsif Equity Long-Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,qsif SIF,11.0546
 2026-02-04,SIF-40,Arudha Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Arudha SIF,10.033
 2026-02-05,SIF-40,Arudha Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Arudha SIF,10.04
 2026-02-06,SIF-40,Arudha Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Arudha SIF,10.039
@@ -14563,6 +14678,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-40,Arudha Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Arudha SIF,10.463
 2026-12-09,SIF-40,Arudha Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Arudha SIF,10.469
 2026-12-10,SIF-40,Arudha Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Arudha SIF,10.467
+2026-12-11,SIF-40,Arudha Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Arudha SIF,10.47
 2026-08-19,SIF-43,Arudha Hybrid Long-Short Fund,Regular Plan,FORTNIGHTLY IDCW,Hybrid Long-Short,Arudha SIF,10.007
 2026-08-20,SIF-43,Arudha Hybrid Long-Short Fund,Regular Plan,FORTNIGHTLY IDCW,Hybrid Long-Short,Arudha SIF,9.992
 2026-08-21,SIF-43,Arudha Hybrid Long-Short Fund,Regular Plan,FORTNIGHTLY IDCW,Hybrid Long-Short,Arudha SIF,9.996
@@ -14638,6 +14754,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-43,Arudha Hybrid Long-Short Fund,Regular Plan,FORTNIGHTLY IDCW,Hybrid Long-Short,Arudha SIF,10.019
 2026-12-09,SIF-43,Arudha Hybrid Long-Short Fund,Regular Plan,FORTNIGHTLY IDCW,Hybrid Long-Short,Arudha SIF,10.024
 2026-12-10,SIF-43,Arudha Hybrid Long-Short Fund,Regular Plan,FORTNIGHTLY IDCW,Hybrid Long-Short,Arudha SIF,10.023
+2026-12-11,SIF-43,Arudha Hybrid Long-Short Fund,Regular Plan,FORTNIGHTLY IDCW,Hybrid Long-Short,Arudha SIF,10.025
 2026-02-04,SIF-44,Arudha Hybrid Long-Short Fund,Regular Plan,MONTHLY IDCW,Hybrid Long-Short,Arudha SIF,10.033
 2026-02-05,SIF-44,Arudha Hybrid Long-Short Fund,Regular Plan,MONTHLY IDCW,Hybrid Long-Short,Arudha SIF,10.04
 2026-02-06,SIF-44,Arudha Hybrid Long-Short Fund,Regular Plan,MONTHLY IDCW,Hybrid Long-Short,Arudha SIF,10.039
@@ -14843,6 +14960,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-44,Arudha Hybrid Long-Short Fund,Regular Plan,MONTHLY IDCW,Hybrid Long-Short,Arudha SIF,10.463
 2026-12-09,SIF-44,Arudha Hybrid Long-Short Fund,Regular Plan,MONTHLY IDCW,Hybrid Long-Short,Arudha SIF,10.469
 2026-12-10,SIF-44,Arudha Hybrid Long-Short Fund,Regular Plan,MONTHLY IDCW,Hybrid Long-Short,Arudha SIF,10.467
+2026-12-11,SIF-44,Arudha Hybrid Long-Short Fund,Regular Plan,MONTHLY IDCW,Hybrid Long-Short,Arudha SIF,10.47
 2026-02-04,SIF-48,Arudha Hybrid Long-Short Fund,Direct Plan,HALF YEARLY IDCW,Hybrid Long-Short,Arudha SIF,10.034
 2026-02-05,SIF-48,Arudha Hybrid Long-Short Fund,Direct Plan,HALF YEARLY IDCW,Hybrid Long-Short,Arudha SIF,10.041
 2026-02-06,SIF-48,Arudha Hybrid Long-Short Fund,Direct Plan,HALF YEARLY IDCW,Hybrid Long-Short,Arudha SIF,10.04
@@ -15048,6 +15166,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-48,Arudha Hybrid Long-Short Fund,Direct Plan,HALF YEARLY IDCW,Hybrid Long-Short,Arudha SIF,10.501
 2026-12-09,SIF-48,Arudha Hybrid Long-Short Fund,Direct Plan,HALF YEARLY IDCW,Hybrid Long-Short,Arudha SIF,10.508
 2026-12-10,SIF-48,Arudha Hybrid Long-Short Fund,Direct Plan,HALF YEARLY IDCW,Hybrid Long-Short,Arudha SIF,10.506
+2026-12-11,SIF-48,Arudha Hybrid Long-Short Fund,Direct Plan,HALF YEARLY IDCW,Hybrid Long-Short,Arudha SIF,10.509
 2025-10-20,SIF-5,qsif Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,10.0189
 2025-10-23,SIF-5,qsif Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,10.0262
 2025-10-24,SIF-5,qsif Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,10.0141
@@ -15328,6 +15447,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-5,qsif Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,12.9513
 2026-12-09,SIF-5,qsif Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,12.9123
 2026-12-10,SIF-5,qsif Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,12.9621
+2026-12-11,SIF-5,qsif Hybrid Long-Short Fund,Direct Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,12.9682
 2026-04-08,SIF-51,Arudha Hybrid Long-Short Fund,Direct Plan,ANNUAL IDCW,Hybrid Long-Short,Arudha SIF,10.016
 2026-04-09,SIF-51,Arudha Hybrid Long-Short Fund,Direct Plan,ANNUAL IDCW,Hybrid Long-Short,Arudha SIF,10.021
 2026-04-10,SIF-51,Arudha Hybrid Long-Short Fund,Direct Plan,ANNUAL IDCW,Hybrid Long-Short,Arudha SIF,10.033
@@ -15494,6 +15614,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-51,Arudha Hybrid Long-Short Fund,Direct Plan,ANNUAL IDCW,Hybrid Long-Short,Arudha SIF,10.407
 2026-12-09,SIF-51,Arudha Hybrid Long-Short Fund,Direct Plan,ANNUAL IDCW,Hybrid Long-Short,Arudha SIF,10.413
 2026-12-10,SIF-51,Arudha Hybrid Long-Short Fund,Direct Plan,ANNUAL IDCW,Hybrid Long-Short,Arudha SIF,10.411
+2026-12-11,SIF-51,Arudha Hybrid Long-Short Fund,Direct Plan,ANNUAL IDCW,Hybrid Long-Short,Arudha SIF,10.414
 2026-02-04,SIF-54,Arudha Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Arudha SIF,10.034
 2026-02-05,SIF-54,Arudha Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Arudha SIF,10.042
 2026-02-06,SIF-54,Arudha Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Arudha SIF,10.04
@@ -15699,6 +15820,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-54,Arudha Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Arudha SIF,10.505
 2026-12-09,SIF-54,Arudha Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Arudha SIF,10.511
 2026-12-10,SIF-54,Arudha Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Arudha SIF,10.509
+2026-12-11,SIF-54,Arudha Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Arudha SIF,10.512
 2026-02-27,SIF-55,DynaSIF Equity Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.006
 2026-03-02,SIF-55,DynaSIF Equity Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.0079
 2026-03-04,SIF-55,DynaSIF Equity Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.0003
@@ -15891,6 +16013,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-55,DynaSIF Equity Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.5546
 2026-12-09,SIF-55,DynaSIF Equity Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.5821
 2026-12-10,SIF-55,DynaSIF Equity Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.4995
+2026-12-11,SIF-55,DynaSIF Equity Long - Short Fund,Regular Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.5387
 2026-02-27,SIF-57,DynaSIF Equity Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.0072
 2026-03-02,SIF-57,DynaSIF Equity Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.0103
 2026-03-04,SIF-57,DynaSIF Equity Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.0036
@@ -16083,6 +16206,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-57,DynaSIF Equity Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.6799
 2026-12-09,SIF-57,DynaSIF Equity Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.7081
 2026-12-10,SIF-57,DynaSIF Equity Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.625
+2026-12-11,SIF-57,DynaSIF Equity Long - Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,DynaSIF SIF,10.6651
 2026-05-27,SIF-59,DynaSIF Equity Long - Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.3538
 2026-05-29,SIF-59,DynaSIF Equity Long - Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.291
 2026-06-01,SIF-59,DynaSIF Equity Long - Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.1901
@@ -16217,6 +16341,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-59,DynaSIF Equity Long - Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.5546
 2026-12-09,SIF-59,DynaSIF Equity Long - Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.5821
 2026-12-10,SIF-59,DynaSIF Equity Long - Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.4995
+2026-12-11,SIF-59,DynaSIF Equity Long - Short Fund,Regular Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.5387
 2025-10-20,SIF-6,qsif Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,10.0183
 2025-10-23,SIF-6,qsif Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,10.0256
 2025-10-24,SIF-6,qsif Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,10.0135
@@ -16497,6 +16622,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-6,qsif Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,12.9513
 2026-12-09,SIF-6,qsif Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,12.9123
 2026-12-10,SIF-6,qsif Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,12.9621
+2026-12-11,SIF-6,qsif Hybrid Long-Short Fund,Direct Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,12.9682
 2026-08-31,SIF-60,DynaSIF Equity Long - Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.7378
 2026-09-01,SIF-60,DynaSIF Equity Long - Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.6643
 2026-09-02,SIF-60,DynaSIF Equity Long - Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.6286
@@ -16565,6 +16691,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-60,DynaSIF Equity Long - Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.6799
 2026-12-09,SIF-60,DynaSIF Equity Long - Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.7081
 2026-12-10,SIF-60,DynaSIF Equity Long - Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.625
+2026-12-11,SIF-60,DynaSIF Equity Long - Short Fund,Direct Plan,IDCW OPTION,Equity Long-Short,DynaSIF SIF,10.6651
 2026-03-30,SIF-61,Arudha Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Arudha SIF,9.826
 2026-03-31,SIF-61,Arudha Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Arudha SIF,9.827
 2026-04-01,SIF-61,Arudha Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Arudha SIF,9.89
@@ -16738,6 +16865,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-61,Arudha Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Arudha SIF,10.757
 2026-12-09,SIF-61,Arudha Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Arudha SIF,10.768
 2026-12-10,SIF-61,Arudha Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Arudha SIF,10.711
+2026-12-11,SIF-61,Arudha Equity Long-Short Fund,Direct Plan,Growth,Equity Long-Short,Arudha SIF,10.746
 2026-03-30,SIF-62,Arudha Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Arudha SIF,9.824
 2026-03-31,SIF-62,Arudha Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Arudha SIF,9.824
 2026-04-01,SIF-62,Arudha Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Arudha SIF,9.886
@@ -16911,6 +17039,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-62,Arudha Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Arudha SIF,10.642
 2026-12-09,SIF-62,Arudha Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Arudha SIF,10.652
 2026-12-10,SIF-62,Arudha Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Arudha SIF,10.595
+2026-12-11,SIF-62,Arudha Equity Long-Short Fund,Regular Plan,Growth,Equity Long-Short,Arudha SIF,10.63
 2026-04-10,SIF-69,Arudha Equity Long-Short Fund,Regular Plan,MONTHLY IDCW,Equity Long-Short,Arudha SIF,10.036
 2026-04-13,SIF-69,Arudha Equity Long-Short Fund,Regular Plan,MONTHLY IDCW,Equity Long-Short,Arudha SIF,10.023
 2026-04-15,SIF-69,Arudha Equity Long-Short Fund,Regular Plan,MONTHLY IDCW,Equity Long-Short,Arudha SIF,10.115
@@ -17076,6 +17205,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-69,Arudha Equity Long-Short Fund,Regular Plan,MONTHLY IDCW,Equity Long-Short,Arudha SIF,10.508
 2026-12-09,SIF-69,Arudha Equity Long-Short Fund,Regular Plan,MONTHLY IDCW,Equity Long-Short,Arudha SIF,10.518
 2026-12-10,SIF-69,Arudha Equity Long-Short Fund,Regular Plan,MONTHLY IDCW,Equity Long-Short,Arudha SIF,10.462
+2026-12-11,SIF-69,Arudha Equity Long-Short Fund,Regular Plan,MONTHLY IDCW,Equity Long-Short,Arudha SIF,10.496
 2025-10-20,SIF-7,qsif Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,10.0163
 2025-10-23,SIF-7,qsif Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,10.0221
 2025-10-24,SIF-7,qsif Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,10.0095
@@ -17356,6 +17486,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-7,qsif Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,12.7292
 2026-12-09,SIF-7,qsif Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,12.6904
 2026-12-10,SIF-7,qsif Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,12.7389
+2026-12-11,SIF-7,qsif Hybrid Long-Short Fund,Regular Plan,GROWTH OPTION,Hybrid Long-Short,qsif SIF,12.7444
 2026-03-30,SIF-71,Arudha Equity Long-Short Fund,Regular Plan,QUARTERLY IDCW,Equity Long-Short,Arudha SIF,9.824
 2026-03-31,SIF-71,Arudha Equity Long-Short Fund,Regular Plan,QUARTERLY IDCW,Equity Long-Short,Arudha SIF,9.824
 2026-04-01,SIF-71,Arudha Equity Long-Short Fund,Regular Plan,QUARTERLY IDCW,Equity Long-Short,Arudha SIF,9.886
@@ -17529,6 +17660,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-71,Arudha Equity Long-Short Fund,Regular Plan,QUARTERLY IDCW,Equity Long-Short,Arudha SIF,10.641
 2026-12-09,SIF-71,Arudha Equity Long-Short Fund,Regular Plan,QUARTERLY IDCW,Equity Long-Short,Arudha SIF,10.652
 2026-12-10,SIF-71,Arudha Equity Long-Short Fund,Regular Plan,QUARTERLY IDCW,Equity Long-Short,Arudha SIF,10.595
+2026-12-11,SIF-71,Arudha Equity Long-Short Fund,Regular Plan,QUARTERLY IDCW,Equity Long-Short,Arudha SIF,10.63
 2026-06-23,SIF-75,Arudha Equity Long-Short Fund,Regular Plan,ANNUAL IDCW,Equity Long-Short,Arudha SIF,9.945
 2026-06-24,SIF-75,Arudha Equity Long-Short Fund,Regular Plan,ANNUAL IDCW,Equity Long-Short,Arudha SIF,9.988
 2026-06-25,SIF-75,Arudha Equity Long-Short Fund,Regular Plan,ANNUAL IDCW,Equity Long-Short,Arudha SIF,9.994
@@ -17645,6 +17777,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-75,Arudha Equity Long-Short Fund,Regular Plan,ANNUAL IDCW,Equity Long-Short,Arudha SIF,10.344
 2026-12-09,SIF-75,Arudha Equity Long-Short Fund,Regular Plan,ANNUAL IDCW,Equity Long-Short,Arudha SIF,10.355
 2026-12-10,SIF-75,Arudha Equity Long-Short Fund,Regular Plan,ANNUAL IDCW,Equity Long-Short,Arudha SIF,10.299
+2026-12-11,SIF-75,Arudha Equity Long-Short Fund,Regular Plan,ANNUAL IDCW,Equity Long-Short,Arudha SIF,10.333
 2026-03-30,SIF-79,Apex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Apex SIF,10.02
 2026-03-31,SIF-79,Apex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Apex SIF,10.02
 2026-04-01,SIF-79,Apex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Apex SIF,10.02
@@ -17818,6 +17951,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-79,Apex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Apex SIF,11.0952
 2026-12-09,SIF-79,Apex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Apex SIF,11.1015
 2026-12-10,SIF-79,Apex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Apex SIF,11.0835
+2026-12-11,SIF-79,Apex Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Apex SIF,11.0878
 2025-10-29,SIF-8,qsif Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,10.0584
 2025-10-30,SIF-8,qsif Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,10.0548
 2025-10-31,SIF-8,qsif Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,10.0393
@@ -18022,6 +18156,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-8,qsif Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,12.9372
 2026-12-09,SIF-8,qsif Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,12.8978
 2026-12-10,SIF-8,qsif Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,12.9471
+2026-12-11,SIF-8,qsif Hybrid Long-Short Fund,Regular Plan,IDCW OPTION,Hybrid Long-Short,qsif SIF,12.9527
 2026-03-30,SIF-80,Apex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Apex SIF,10.02
 2026-03-31,SIF-80,Apex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Apex SIF,10.02
 2026-04-01,SIF-80,Apex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Apex SIF,10.02
@@ -18195,6 +18330,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-80,Apex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Apex SIF,11.0052
 2026-12-09,SIF-80,Apex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Apex SIF,11.0112
 2026-12-10,SIF-80,Apex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Apex SIF,10.9929
+2026-12-11,SIF-80,Apex Hybrid Long-Short Fund,Regular Plan,Growth,Hybrid Long-Short,Apex SIF,10.9968
 2026-03-30,SIF-81,Apex Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Apex SIF,10.02
 2026-03-31,SIF-81,Apex Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Apex SIF,10.02
 2026-04-01,SIF-81,Apex Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Apex SIF,10.02
@@ -18307,6 +18443,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-81,Apex Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Apex SIF,11.0052
 2026-12-09,SIF-81,Apex Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Apex SIF,11.0111
 2026-12-10,SIF-81,Apex Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Apex SIF,10.9928
+2026-12-11,SIF-81,Apex Hybrid Long-Short Fund,Regular Plan,IDCW,Hybrid Long-Short,Apex SIF,10.9968
 2026-03-30,SIF-83,Apex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Apex SIF,10.02
 2026-03-31,SIF-83,Apex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Apex SIF,10.02
 2026-04-01,SIF-83,Apex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Apex SIF,10.02
@@ -18480,6 +18617,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-83,Apex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Apex SIF,11.0949
 2026-12-09,SIF-83,Apex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Apex SIF,11.1013
 2026-12-10,SIF-83,Apex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Apex SIF,11.0832
+2026-12-11,SIF-83,Apex Hybrid Long-Short Fund,Direct Plan,IDCW,Hybrid Long-Short,Apex SIF,11.0876
 2026-03-30,SIF-86,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.0209
 2026-03-31,SIF-86,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.0217
 2026-04-02,SIF-86,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.0095
@@ -18652,6 +18790,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-86,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.4885
 2026-12-09,SIF-86,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.5046
 2026-12-10,SIF-86,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.4783
+2026-12-11,SIF-86,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.511
 2026-03-30,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.0188
 2026-03-31,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.0192
 2026-04-02,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.0063
@@ -18824,6 +18963,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.3909
 2026-12-09,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.4065
 2026-12-10,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.38
+2026-12-11,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.412
 2026-03-30,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.0209
 2026-03-31,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.0217
 2026-04-02,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.0095
@@ -18996,6 +19136,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.4885
 2026-12-09,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.5046
 2026-12-10,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.4783
+2026-12-11,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.511
 2026-03-30,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.0188
 2026-03-31,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.0192
 2026-04-02,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.0063
@@ -19168,6 +19309,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.3909
 2026-12-09,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.4065
 2026-12-10,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.38
+2026-12-11,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.412
 2025-10-24,SIF-9,Altiva Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Altiva SIF,10.0102
 2025-10-27,SIF-9,Altiva Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Altiva SIF,10.0142
 2025-10-28,SIF-9,Altiva Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Altiva SIF,10.0156
@@ -19446,6 +19588,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-9,Altiva Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Altiva SIF,11.1909
 2026-12-09,SIF-9,Altiva Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Altiva SIF,11.1905
 2026-12-10,SIF-9,Altiva Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Altiva SIF,11.1871
+2026-12-11,SIF-9,Altiva Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Altiva SIF,11.188
 2026-04-24,SIF-90,qsif Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,10.011
 2026-04-27,SIF-90,qsif Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,10.0146
 2026-04-28,SIF-90,qsif Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,10.0103
@@ -19603,6 +19746,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-90,qsif Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,13.0156
 2026-12-09,SIF-90,qsif Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,13.0
 2026-12-10,SIF-90,qsif Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.9592
+2026-12-11,SIF-90,qsif Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.9515
 2026-04-24,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,10.0092
 2026-04-27,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,10.0116
 2026-04-28,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,10.0069
@@ -19760,6 +19904,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.8916
 2026-12-09,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.8757
 2026-12-10,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.8349
+2026-12-11,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.8267
 2026-04-24,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,10.011
 2026-04-27,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,10.0146
 2026-04-28,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,10.0103
@@ -19917,6 +20062,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,13.0156
 2026-12-09,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,13.0
 2026-12-10,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.9592
+2026-12-11,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.9515
 2026-04-24,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,10.0092
 2026-04-27,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,10.0116
 2026-04-28,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,10.0069
@@ -20074,6 +20220,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.8916
 2026-12-09,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.8757
 2026-12-10,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.8349
+2026-12-11,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.8267
 2026-04-29,SIF-94,Sapphire Equity Long-Short SIF,Direct Plan,IDCW,Equity Long-Short,Sapphire SIF,1000.0
 2026-05-04,SIF-94,Sapphire Equity Long-Short SIF,Direct Plan,IDCW,Equity Long-Short,Sapphire SIF,997.5808
 2026-05-05,SIF-94,Sapphire Equity Long-Short SIF,Direct Plan,IDCW,Equity Long-Short,Sapphire SIF,998.3543
@@ -20226,6 +20373,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-94,Sapphire Equity Long-Short SIF,Direct Plan,IDCW,Equity Long-Short,Sapphire SIF,1047.6673
 2026-12-09,SIF-94,Sapphire Equity Long-Short SIF,Direct Plan,IDCW,Equity Long-Short,Sapphire SIF,1049.3984
 2026-12-10,SIF-94,Sapphire Equity Long-Short SIF,Direct Plan,IDCW,Equity Long-Short,Sapphire SIF,1041.2707
+2026-12-11,SIF-94,Sapphire Equity Long-Short SIF,Direct Plan,IDCW,Equity Long-Short,Sapphire SIF,1045.9201
 2026-04-29,SIF-95,Sapphire Equity Long-Short SIF,Direct Plan,Growth,Equity Long-Short,Sapphire SIF,1000.0
 2026-05-04,SIF-95,Sapphire Equity Long-Short SIF,Direct Plan,Growth,Equity Long-Short,Sapphire SIF,997.5808
 2026-05-05,SIF-95,Sapphire Equity Long-Short SIF,Direct Plan,Growth,Equity Long-Short,Sapphire SIF,998.3543
@@ -20378,6 +20526,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-95,Sapphire Equity Long-Short SIF,Direct Plan,Growth,Equity Long-Short,Sapphire SIF,1047.6673
 2026-12-09,SIF-95,Sapphire Equity Long-Short SIF,Direct Plan,Growth,Equity Long-Short,Sapphire SIF,1049.3984
 2026-12-10,SIF-95,Sapphire Equity Long-Short SIF,Direct Plan,Growth,Equity Long-Short,Sapphire SIF,1041.2707
+2026-12-11,SIF-95,Sapphire Equity Long-Short SIF,Direct Plan,Growth,Equity Long-Short,Sapphire SIF,1045.9201
 2026-04-29,SIF-96,Sapphire Equity Long-Short SIF,Regular Plan,Growth,Equity Long-Short,Sapphire SIF,1000.0
 2026-05-04,SIF-96,Sapphire Equity Long-Short SIF,Regular Plan,Growth,Equity Long-Short,Sapphire SIF,997.3431
 2026-05-05,SIF-96,Sapphire Equity Long-Short SIF,Regular Plan,Growth,Equity Long-Short,Sapphire SIF,998.0688
@@ -20530,6 +20679,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-96,Sapphire Equity Long-Short SIF,Regular Plan,Growth,Equity Long-Short,Sapphire SIF,1036.7559
 2026-12-09,SIF-96,Sapphire Equity Long-Short SIF,Regular Plan,Growth,Equity Long-Short,Sapphire SIF,1038.4216
 2026-12-10,SIF-96,Sapphire Equity Long-Short SIF,Regular Plan,Growth,Equity Long-Short,Sapphire SIF,1030.3318
+2026-12-11,SIF-96,Sapphire Equity Long-Short SIF,Regular Plan,Growth,Equity Long-Short,Sapphire SIF,1034.885
 2026-04-29,SIF-97,Sapphire Equity Long-Short SIF,Regular Plan,IDCW,Equity Long-Short,Sapphire SIF,1000.0
 2026-05-04,SIF-97,Sapphire Equity Long-Short SIF,Regular Plan,IDCW,Equity Long-Short,Sapphire SIF,997.3431
 2026-05-05,SIF-97,Sapphire Equity Long-Short SIF,Regular Plan,IDCW,Equity Long-Short,Sapphire SIF,998.0688
@@ -20682,6 +20832,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-97,Sapphire Equity Long-Short SIF,Regular Plan,IDCW,Equity Long-Short,Sapphire SIF,1036.7559
 2026-12-09,SIF-97,Sapphire Equity Long-Short SIF,Regular Plan,IDCW,Equity Long-Short,Sapphire SIF,1038.4216
 2026-12-10,SIF-97,Sapphire Equity Long-Short SIF,Regular Plan,IDCW,Equity Long-Short,Sapphire SIF,1030.3318
+2026-12-11,SIF-97,Sapphire Equity Long-Short SIF,Regular Plan,IDCW,Equity Long-Short,Sapphire SIF,1034.885
 2026-05-20,SIF-98,Titanium Equity Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,10.0349
 2026-05-21,SIF-98,Titanium Equity Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,10.0424
 2026-05-22,SIF-98,Titanium Equity Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,10.0527
@@ -20821,6 +20972,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-98,Titanium Equity Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,10.8521
 2026-12-09,SIF-98,Titanium Equity Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,10.837
 2026-12-10,SIF-98,Titanium Equity Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,10.785
+2026-12-11,SIF-98,Titanium Equity Long-Short Fund,Regular Plan,IDCW PAYOUT OPTION,Equity Long-Short,Titanium SIF,10.8156
 2026-05-20,SIF-99,Titanium Equity Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.0389
 2026-05-21,SIF-99,Titanium Equity Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.047
 2026-05-22,SIF-99,Titanium Equity Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.0578
@@ -20960,3 +21112,4 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-08,SIF-99,Titanium Equity Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.9696
 2026-12-09,SIF-99,Titanium Equity Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.955
 2026-12-10,SIF-99,Titanium Equity Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.9029
+2026-12-11,SIF-99,Titanium Equity Long-Short Fund,Direct Plan,GROWTH OPTION,Equity Long-Short,Titanium SIF,10.9344

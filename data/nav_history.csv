@@ -4437,6 +4437,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-124,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.4995
 2026-12-22,SIF-124,iSIF Active Asset Allocator Long-Short Fund,Direct Plan,,Active Asset Allocator,iSIF SIF,10.4827
 2026-12-23,SIF-124,iSIF Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,iSIF SIF,10.4939
+2026-12-24,SIF-124,iSIF Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,iSIF SIF,10.4767
 2026-06-08,SIF-125,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,9.9972
 2026-06-09,SIF-125,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.0098
 2026-06-10,SIF-125,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.0019
@@ -4574,6 +4575,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-125,iSIF Active Asset Allocator Long-Short Fund,,,Active Asset Allocator,iSIF SIF,10.5768
 2026-12-22,SIF-125,iSIF Active Asset Allocator Long-Short Fund,Regular Plan,,Active Asset Allocator,iSIF SIF,10.5602
 2026-12-23,SIF-125,iSIF Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,iSIF SIF,10.5718
+2026-12-24,SIF-125,iSIF Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,iSIF SIF,10.5548
 2026-06-08,SIF-126,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.0
 2026-06-09,SIF-126,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.0
 2026-06-10,SIF-126,iSIF Equity Long-Short Fund,,,Equity Long-Short,iSIF SIF,10.0
@@ -9299,6 +9301,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-165,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.1927
 2026-12-22,SIF-165,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.1906
 2026-12-23,SIF-165,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.2054
+2026-12-24,SIF-165,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.204
 2026-10-16,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.0208
 2026-10-19,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.0217
 2026-10-21,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.0096
@@ -9345,6 +9348,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.2185
 2026-12-22,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.2168
 2026-12-23,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.232
+2026-12-24,SIF-166,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.231
 2026-10-16,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.0208
 2026-10-19,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.0217
 2026-10-21,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.0096
@@ -9391,6 +9395,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.2185
 2026-12-22,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.2168
 2026-12-23,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.232
+2026-12-24,SIF-167,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,Titanium SIF,10.231
 2026-10-16,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.0191
 2026-10-19,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.0189
 2026-10-21,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.0062
@@ -9437,6 +9442,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.1927
 2026-12-22,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.1906
 2026-12-23,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.2054
+2026-12-24,SIF-168,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,IDCW REINVESTMENT,Active Asset Allocator,Titanium SIF,10.204
 2026-10-16,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.0191
 2026-10-19,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.0189
 2026-10-21,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.0062
@@ -9483,6 +9489,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.1927
 2026-12-22,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.1906
 2026-12-23,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.2054
+2026-12-24,SIF-169,Titanium Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,Titanium SIF,10.204
 2026-10-16,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.0208
 2026-10-19,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.0217
 2026-10-21,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.0096
@@ -9529,6 +9536,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.2185
 2026-12-22,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.2168
 2026-12-23,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.232
+2026-12-24,SIF-170,Titanium Active Asset Allocator Long-Short Fund,Direct Plan,IDCW PAYOUT,Active Asset Allocator,Titanium SIF,10.231
 2026-10-26,SIF-171,MSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,MSIF,10.0178
 2026-10-27,SIF-171,MSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,MSIF,10.0228
 2026-10-28,SIF-171,MSIF Equity Long-Short Fund,Regular Plan,IDCW,Equity Long-Short,MSIF,10.0076
@@ -9686,6 +9694,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-175,Summit Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1537
 2026-12-22,SIF-175,Summit Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1551
 2026-12-23,SIF-175,Summit Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1597
+2026-12-24,SIF-175,Summit Active Asset Allocator Long-Short Fund,Direct Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.162
 2026-11-04,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.01
 2026-11-05,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.02
 2026-11-06,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.03
@@ -9720,6 +9729,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1502
 2026-12-22,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1516
 2026-12-23,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1559
+2026-12-24,SIF-176,Summit Active Asset Allocator Long-Short Fund,Direct Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1583
 2026-11-04,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.01
 2026-11-05,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.02
 2026-11-06,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.02
@@ -9754,6 +9764,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1402
 2026-12-22,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1415
 2026-12-23,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1453
+2026-12-24,SIF-177,Summit Active Asset Allocator Long-Short Fund,Regular Plan,Growth,Active Asset Allocator,SUMMIT SIF,10.1474
 2026-11-04,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.01
 2026-11-05,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.02
 2026-11-06,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.02
@@ -9788,6 +9799,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1412
 2026-12-22,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1424
 2026-12-23,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1465
+2026-12-24,SIF-178,Summit Active Asset Allocator Long-Short Fund,Regular Plan,IDCW,Active Asset Allocator,SUMMIT SIF,10.1486
 2026-11-09,SIF-181,Eminence Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0197
 2026-11-11,SIF-181,Eminence Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0203
 2026-11-12,SIF-181,Eminence Hybrid Long Short Fund,Direct Plan,Growth,Hybrid Long-Short,Eminence SIF,10.0209
@@ -20063,6 +20075,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-86,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.4867
 2026-12-22,SIF-86,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.4638
 2026-12-23,SIF-86,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.4913
+2026-12-24,SIF-86,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.4755
 2026-03-30,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.0188
 2026-03-31,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.0192
 2026-04-02,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.0063
@@ -20244,6 +20257,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.3841
 2026-12-22,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.3611
 2026-12-23,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.3879
+2026-12-24,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.3719
 2026-03-30,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.0209
 2026-03-31,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.0217
 2026-04-02,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.0095
@@ -20425,6 +20439,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.4867
 2026-12-22,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.4638
 2026-12-23,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.4913
+2026-12-24,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,DynaSIF SIF,10.4755
 2026-03-30,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.0188
 2026-03-31,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.0192
 2026-04-02,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.0063
@@ -20606,6 +20621,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.3841
 2026-12-22,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.3611
 2026-12-23,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.3879
+2026-12-24,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,DynaSIF SIF,10.3719
 2025-10-24,SIF-9,Altiva Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Altiva SIF,10.0102
 2025-10-27,SIF-9,Altiva Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Altiva SIF,10.0142
 2025-10-28,SIF-9,Altiva Hybrid Long-Short Fund,Direct Plan,Growth,Hybrid Long-Short,Altiva SIF,10.0156
@@ -21060,6 +21076,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-90,qsif Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,13.0051
 2026-12-22,SIF-90,qsif Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.9666
 2026-12-23,SIF-90,qsif Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.9949
+2026-12-24,SIF-90,qsif Active Asset Allocator Long-Short Fund,Direct Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.9839
 2026-04-24,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,10.0092
 2026-04-27,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,10.0116
 2026-04-28,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,10.0069
@@ -21226,6 +21243,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.8753
 2026-12-22,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.8367
 2026-12-23,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.8643
+2026-12-24,SIF-91,qsif Active Asset Allocator Long-Short Fund,Regular Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.853
 2026-04-24,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,10.011
 2026-04-27,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,10.0146
 2026-04-28,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,10.0103
@@ -21392,6 +21410,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,13.0051
 2026-12-22,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.9666
 2026-12-23,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.9949
+2026-12-24,SIF-92,qsif Active Asset Allocator Long-Short Fund,Direct Plan,IDCW OPTION,Active Asset Allocator,qsif SIF,12.9839
 2026-04-24,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,10.0092
 2026-04-27,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,10.0116
 2026-04-28,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,10.0069
@@ -21558,6 +21577,7 @@ date,code,scheme,plan,option,category,amc,nav
 2026-12-21,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.8753
 2026-12-22,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.8367
 2026-12-23,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.8643
+2026-12-24,SIF-93,qsif Active Asset Allocator Long-Short Fund,Regular Plan,GROWTH OPTION,Active Asset Allocator,qsif SIF,12.853
 2026-04-29,SIF-94,Sapphire Equity Long-Short SIF,Direct Plan,IDCW,Equity Long-Short,Sapphire SIF,1000.0
 2026-05-04,SIF-94,Sapphire Equity Long-Short SIF,Direct Plan,IDCW,Equity Long-Short,Sapphire SIF,997.5808
 2026-05-05,SIF-94,Sapphire Equity Long-Short SIF,Direct Plan,IDCW,Equity Long-Short,Sapphire SIF,998.3543
